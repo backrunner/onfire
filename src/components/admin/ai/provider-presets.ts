@@ -26,7 +26,7 @@ export const PROVIDER_PRESETS: Record<AIProviderValue, ProviderPreset> = {
     languageModels: [
       "openai/gpt-5.6-luna",
       "google/gemini-3.8-flash",
-      "deepseek/deepseek-v4.1-flash",
+      "deepseek/deepseek-v4.1-flash-1214",
       "anthropic/claude-sonnet-5",
       "anthropic/claude-fable-5.1",
       "openai/gpt-6-astra",
