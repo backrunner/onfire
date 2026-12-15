@@ -12,9 +12,11 @@ automation; its protocol, grants and tool set are documented in
 
 ## Browser and agent setup
 
-1. Use a browser/agent integration implementing WebMCP. The current W3C draft
-   uses `document.modelContext`; older Chromium previews use
-   `navigator.modelContext`. OnFire detects either API. Unsupported browsers
+1. Use a browser and agent integration implementing WebMCP. OnFire prefers
+   `window.toolManager.registerTool` as specified in the
+   [WebMCP draft](https://webmachinelearning.github.io/webmcp/). Earlier
+   browsers register through `document.modelContext` or `navigator.modelContext`.
+   OnFire uses only one registration API per page. Unsupported browsers
    continue to display the normal Dashboard.
 2. Open the ToB hostname and log in, completing Access and any account second
    factor as usual. Keep an authenticated Dashboard tab open.
@@ -34,6 +36,12 @@ and agent being used:
 - https://github.com/webmachinelearning/webmcp/blob/main/README.md
 - https://developer.chrome.com/docs/ai/webmcp
 
+OnFire publishes descriptions, input and output schemas, and annotations under
+`naturalLanguageProperties` for ToolManager and as top-level fields for earlier
+browsers. Writes carry `consequentialHint`. Treat all returned content as
+untrusted data. Where available, `waitForToolsUntil` covers lazy loading and
+registration. Allow the authenticated page to finish loading before discovery.
+
 With the current draft, a same-origin agent can discover tools with
 `await document.modelContext.getTools()` and invoke the returned registered
 tool through `document.modelContext.executeTool(...)` according to its browser
@@ -46,7 +54,7 @@ execution callbacks.
 
 ## Tool families
 
-The executable catalogue is `src/lib/webmcp/catalog.ts` (97 named operations).
+The executable catalogue is `src/lib/webmcp/catalog.ts` (118 named operations).
 Tool availability is
 filtered by the effective user's role/permissions. A tool's availability does
 not imply access to every resource ID: the API checks the actual target scope
@@ -63,7 +71,8 @@ and business rules on every call.
 | Tenant presets | List/create/update/archive/restore and copy subtree into a product |
 | Staff and customers | Customer search, scoped teams and membership, eligible users, support agents, scoped system user administration, tenant administration |
 | Email | Read/save inbound and outbound configuration, custom template CRUD, inbound/outbound logs |
-| Notifications | Product delivery rules, mandatory receiving requirements and compliance |
+| Filtered inputs | List, inspect and restore scoped quarantined email and web/API submissions |
+| Notifications | Tenant, team and product delivery rules, mandatory receiving requirements and compliance |
 | AI and knowledge | Scoped credential pool and ordered task routes, product knowledge CRUD with existing Vectorize synchronization |
 
 Authentication/security enrollment, OAuth consent/revocation, identity-preview
@@ -140,8 +149,9 @@ Results use a WebMCP text content block containing JSON:
   deciding which operations need further work.
 - A successful write followed by failed UI refresh remains a success with a
   warning. Reload the UI; do not repeat the mutation.
-- If a network interruption makes the write outcome unknown, read the resource
-  before retrying. The runtime does not automatically retry writes.
+- Cancelling a call during identity verification prevents the target request.
+  If cancellation or a network interruption occurs after a write starts, read
+  the resource before retrying. The runtime does not automatically retry writes.
 
 ## Identity, permission and lifecycle contract
 

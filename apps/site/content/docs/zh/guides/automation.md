@@ -58,8 +58,9 @@ Origin，存在时须准确匹配 ToB。发现/OAuth/MCP 响应不可缓存。�
 
 ## 工作台 WebMCP
 
-在兼容浏览器登录 ToB 并保持工作台页打开。OnFire 检测 `document.modelContext`
-及旧 `navigator.modelContext`，不支持时保留正常 UI。工具发现按当前权限过滤，
+在兼容浏览器登录管理端，等工作台加载完成后，让 Agent 连接该标签页并保持页面打开。
+OnFire 优先通过 `window.toolManager` 注册工具，也兼容旧版的 `document.modelContext`
+和 `navigator.modelContext`。不支持 WebMCP 的浏览器仍可正常使用工作台。工具按当前权限过滤，
 执行先验证身份再调用常规范围 API，预览只暴露读操作。
 
 工具涵盖工单、产品、类型/表单/版本、内部状态、人员/客户、邮件、通知及范围 AI/知识。

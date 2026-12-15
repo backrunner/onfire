@@ -1,6 +1,24 @@
 # OnFire Project Status
 
-Updated: 2026-11-10
+Updated: 2026-12-16
+
+## Dashboard WebMCP compatibility — 2026-12-16
+
+- Prefer the draft `window.toolManager` registration API with agent-facing
+  descriptions, schemas and annotations. Keep both ModelContext registration
+  variants. Register permitted tools together and signal readiness during lazy
+  loading. Handle call cancellation, page restoration and late identity results.
+- Verified the local Worker against an isolated, seeded D1 database. Native
+  WebMCP in Chromium 149, 153 and 160 returned all 118 SuperAdmin tools on the
+  first nonempty discovery. Ticket list, priority change, readback and restore
+  passed. Agent preview exposed seven read tools and the write API returned
+  403. Simulated page transitions restored tools and expired sessions cleared
+  them. The draft ToolManager path used a test double. With WebMCP disabled,
+  the Dashboard loaded without registering tools.
+- Frozen install, binding checks, TypeScript, 945 tests and Worker builds passed
+  locally. Next.js 16.4.3 issued a security advisory during the build. Production
+  dependency audit findings remain open. No dependency upgrade, migration or
+  deployment is part of this change.
 
 ## Production release — 2026-11-10
 
@@ -1144,15 +1162,15 @@ Updated: 2026-11-10
   are local build comparisons, not measured production response-time gains.
   No migration, binding or dependency change is required.
 
-- Authenticated Dashboard pages now register 97 native WebMCP tools, filtered by
+- Authenticated Dashboard pages register up to 118 native WebMCP tools, filtered by
   effective role and preview state. The catalogue covers ticket workflows,
   products, ticket types, immutable form versions, internal states, tenant
   presets, staff/customers, email, notification policy, scoped AI credentials
   and task routes, and product knowledge. Every call verifies the live browser
   identity and reuses the scoped ToB API; writes refresh Dashboard SWR data.
-- WebMCP supports current `document.modelContext` registration with abort
-  signals and earlier `navigator.modelContext` implementations with explicit
-  unregistration. Expiry, identity changes and page departure invalidate old
+- WebMCP prefers `window.toolManager` registration and supports earlier
+  `document.modelContext` and `navigator.modelContext` implementations.
+  Cleanup uses abort signals or explicit unregistration. Expiry, identity changes and page departure invalidate old
   callbacks. Unsupported browsers retain normal Dashboard behavior. The
   catalogue loads on demand, input schemas are cached, concurrent identity
   checks are coalesced, and mutations refresh only affected SWR resources.

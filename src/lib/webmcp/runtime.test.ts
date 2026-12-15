@@ -4,7 +4,8 @@ import { describe, expect, it, vi, afterEach } from "vitest";
 import type { MeResponse } from "@/lib/api/types";
 import { Role, rolePermissions } from "@/lib/types";
 import { operationAllowed, operationInput, webMcpOperations } from "./catalog";
-import { buildOperationRequest, getWebMcpContext, sessionRequest, WebMcpRegistry, type WebMcpTool, type WebMcpContext } from "./runtime";
+import { getWebMcpContext, type WebMcpTool, type WebMcpContext } from "./browser";
+import { buildOperationRequest, sessionRequest, WebMcpRegistry } from "./runtime";
 
 function identity(role = Role.SuperAdmin): MeResponse {
   return { user: { id: "user-1", email: "admin@example.test", displayName: "Admin", tenantId: "tenant-1" }, role, permissions: [...rolePermissions[role]], tenantIds: ["tenant-1"], productIds: ["product-1"], teamIds: ["team-1"] };
@@ -31,11 +32,39 @@ function payload(result: Awaited<ReturnType<WebMcpTool["execute"]>>) { return JS
 afterEach(() => vi.unstubAllGlobals());
 
 describe("WebMCP catalogue and browser compatibility", () => {
-  it("registers JSON schemas for every operation with both browser APIs", async () => {
+  it("prefers ToolManager and publishes agent-visible metadata even with a discovery-only ModelContext", async () => {
+    const h = harness(identity(), true);
+    const consumer = { modelContext: { getTools: vi.fn() } };
+    const legacy = { modelContext: { registerTool: vi.fn() } };
+    const ready = vi.fn();
+    h.context.waitForToolsUntil = ready;
+    const owner = { toolManager: h.context };
+    expect(getWebMcpContext(owner, legacy, legacy)).toBe(h.context);
+    expect(getWebMcpContext(owner, consumer, {})).toBe(h.context);
+    expect(getWebMcpContext({}, consumer, {})).toBeUndefined();
+    const registration = h.registry.setIdentity(identity());
+    expect(ready).toHaveBeenCalledWith(registration);
+    await registration;
+    expect(h.tools.size).toBe(webMcpOperations.length);
+    for (const tool of h.tools.values()) {
+      const read = operation(tool.name.slice(7)).method === "GET";
+      expect(tool.naturalLanguageProperties).toMatchObject({
+        description: tool.description,
+        inputSchema: tool.inputSchema,
+        outputSchema: { type: "object", required: ["content"], properties: { isError: { type: "boolean" } } },
+        annotations: { readOnlyHint: read, consequentialHint: !read, untrustedContentHint: true },
+      });
+    }
+    expect(legacy.modelContext.registerTool).not.toHaveBeenCalled();
+    await h.registry.dispose();
+    expect(h.tools.size).toBe(0);
+  });
+
+  it("registers JSON schemas for every operation with both earlier browser APIs", async () => {
     expect(new Set(webMcpOperations.map((op) => op.name)).size).toBe(webMcpOperations.length);
     for (const modern of [false, true]) {
       const h = harness(identity(), modern);
-      expect(getWebMcpContext(modern ? { modelContext: h.context } : {}, modern ? {} : { modelContext: h.context })).toBe(h.context);
+      expect(getWebMcpContext({}, modern ? { modelContext: h.context } : {}, modern ? {} : { modelContext: h.context })).toBe(h.context);
       await h.registry.setIdentity(identity());
       expect(h.onRegistrationError).not.toHaveBeenCalled();
       expect(h.tools.size).toBe(webMcpOperations.length);
@@ -50,7 +79,7 @@ describe("WebMCP catalogue and browser compatibility", () => {
       await h.registry.dispose();
       expect(h.tools.size).toBe(0);
     }
-    expect(getWebMcpContext({}, {})).toBeUndefined();
+    expect(getWebMcpContext({}, {}, {})).toBeUndefined();
   });
 
   it("maps every operation to an existing authenticated route and its permission gate", () => {
@@ -139,6 +168,49 @@ describe("WebMCP execution lifecycle", () => {
     await h.registry.dispose();
   });
 
+  it("cancels a write during the shared identity lookup without cancelling other calls", async () => {
+    const h = harness();
+    await h.registry.setIdentity(identity());
+    const controller = new AbortController();
+    const write = h.tools.get("onfire_reply_ticket")!.execute({ id: "ticket-1", body: { content: "Hi" } }, controller);
+    const read = h.tools.get("onfire_get_context")!.execute({});
+    controller.abort();
+    expect(payload(await write)).toMatchObject({ ok: false, error: "Tool call cancelled." });
+    expect(payload(await read).ok).toBe(true);
+    expect(h.request).toHaveBeenCalledOnce();
+    expect(h.onMutation).not.toHaveBeenCalled();
+    await h.registry.dispose();
+  });
+
+  it("propagates browser cancellation to the target fetch without unregistering tools", async () => {
+    const h = harness();
+    await h.registry.setIdentity(identity());
+    const controller = new AbortController();
+    h.request.mockResolvedValueOnce(identity()).mockImplementationOnce(async (_, init) => {
+      controller.abort();
+      init?.signal?.throwIfAborted();
+      return {};
+    });
+    const result = await h.tools.get("onfire_close_ticket")!.execute({ id: "ticket-1", body: {} }, controller);
+    expect(payload(result).error).toContain("outcome is unknown");
+    expect(h.tools.size).toBe(webMcpOperations.length);
+    expect(h.onMutation).not.toHaveBeenCalled();
+    await h.registry.dispose();
+  });
+
+  it("does not restore tools when a delayed identity lookup resolves after logout", async () => {
+    const h = harness();
+    await h.registry.setIdentity(identity());
+    const pending = Promise.withResolvers<MeResponse>();
+    h.request.mockReturnValueOnce(pending.promise);
+    const read = h.tools.get("onfire_get_context")!.execute({});
+    await h.registry.dispose();
+    pending.resolve(identity(Role.Agent));
+    expect(payload(await read).status).toBe(401);
+    expect(h.onIdentity).not.toHaveBeenCalled();
+    expect(h.tools.size).toBe(0);
+  });
+
   it("returns server scope errors without claiming a mutation succeeded", async () => {
     const me = identity(Role.ProductAdmin);
     const h = harness(me);
@@ -216,6 +288,26 @@ describe("WebMCP execution lifecycle", () => {
     const result = await h.tools.get("onfire_reply_ticket")!.execute({ id: "ticket-1", body: { content: "Hi" } });
     expect(payload(result).error).toContain("outcome is unknown");
     expect(h.request).toHaveBeenCalledTimes(2);
+    await h.registry.dispose();
+  });
+
+  it("announces a complete batch without waiting for each previous tool to finish", async () => {
+    const h = harness();
+    const started = Promise.withResolvers<void>();
+    const release = Promise.withResolvers<void>();
+    const register = h.context.registerTool;
+    h.context.registerTool = vi.fn(async (tool, options) => {
+      started.resolve();
+      await release.promise;
+      await register(tool, options);
+    });
+    const registration = h.registry.setIdentity(identity());
+    await started.promise;
+    expect(h.context.registerTool).toHaveBeenCalledTimes(webMcpOperations.length);
+    expect(h.tools.size).toBe(0);
+    release.resolve();
+    await registration;
+    expect(h.tools.size).toBe(webMcpOperations.length);
     await h.registry.dispose();
   });
 

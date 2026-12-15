@@ -143,9 +143,9 @@ tools for tickets, products, ticket types and immutable forms, staff, email,
 notifications, AI routes and knowledge. They use the current Better Auth browser
 session and the existing scoped ToB APIs. Every execution verifies live identity;
 preview mode exposes reads only. Logout/expiry and page departure invalidate
-tools, and writes revalidate Dashboard data. The current `document.modelContext`
-and earlier `navigator.modelContext` APIs are feature-detected; unsupported
-browsers retain the normal UI. This does not expand the separate OAuth `/mcp`
+tools, and writes revalidate Dashboard data. Registration prefers
+`window.toolManager` and falls back to `document.modelContext` or
+`navigator.modelContext`. Unsupported browsers retain the normal UI. This does not expand the separate OAuth `/mcp`
 grant or expose an unauthenticated bridge. See `.agents/WEBMCP_INTEGRATION.md`.
 
 The checked-in configuration uses `support.example.com` (ToC) and

@@ -2,27 +2,24 @@ import { z } from "zod";
 import type { MeResponse } from "@/lib/api/types";
 import type { WebMcpOperation } from "./catalog";
 import { adminIdentityKey } from "@/lib/admin-cache";
+import type { WebMcpContext } from "./browser";
 
-export interface WebMcpTool {
-  name: string;
-  description: string;
-  inputSchema: Record<string, unknown>;
-  annotations: { readOnlyHint: boolean };
-  execute: (input: unknown) => Promise<{ content: { type: "text"; text: string }[]; isError?: boolean }>;
-}
-
-/** Current W3C draft plus the older Chromium navigator implementation. */
-export interface WebMcpContext {
-  registerTool(tool: WebMcpTool, options?: { signal: AbortSignal }): void | Promise<void>;
-  unregisterTool?(name: string): void | Promise<void>;
-}
-
-export function getWebMcpContext(document: object, navigator: object): WebMcpContext | undefined {
-  for (const owner of [document, navigator]) {
-    const context = (owner as { modelContext?: WebMcpContext }).modelContext;
-    if (typeof context?.registerTool === "function") return context;
-  }
-}
+// The JSON payload is serialized inside a WebMCP text block on all browser versions.
+const outputSchema = {
+  type: "object",
+  required: ["content"],
+  properties: {
+    content: {
+      type: "array",
+      items: {
+        type: "object",
+        required: ["type", "text"],
+        properties: { type: { const: "text" }, text: { type: "string" } },
+      },
+    },
+    isError: { type: "boolean" },
+  },
+};
 
 export function identityKey(me: MeResponse | null | undefined): string {
   return adminIdentityKey(me);
@@ -121,8 +118,10 @@ export class WebMcpRegistry {
   /** Coalesce simultaneous live identity checks from multiple tool calls. */
   private getLiveIdentity(): Promise<MeResponse> {
     if (!this.liveIdentityFlight) {
-      this.liveIdentityFlight = this.request("/api/tob/me") as Promise<MeResponse>;
-      void this.liveIdentityFlight.then(() => { this.liveIdentityFlight = null; }, () => { this.liveIdentityFlight = null; });
+      const flight = this.request("/api/tob/me", { signal: this.controller.signal }) as Promise<MeResponse>;
+      this.liveIdentityFlight = flight;
+      const clear = () => { if (this.liveIdentityFlight === flight) this.liveIdentityFlight = null; };
+      void flight.then(clear, clear);
     }
     return this.liveIdentityFlight;
   }
@@ -133,6 +132,7 @@ export class WebMcpRegistry {
     this.key = key;
     const generation = ++this.generation;
     this.controller.abort();
+    this.liveIdentityFlight = null;
     const controller = this.controller = new AbortController();
     const prior = contextQueues.get(this.context) ?? Promise.resolve();
     this.pending = prior.then(async () => {
@@ -141,23 +141,43 @@ export class WebMcpRegistry {
       }
       if (!me || generation !== this.generation) return;
       const operations = await this.getOperations();
-      for (const operation of operations.filter((item) => operationAllowed(item, me))) {
-        if (controller.signal.aborted) break;
+      if (controller.signal.aborted) return;
+      // Submit the entire permitted set in one turn. Await all registrations before
+      // the next identity can clean up or reuse any of these tool names.
+      const allowed = operations.filter((operation) => operationAllowed(operation, me));
+      await Promise.all(allowed.map(async (operation) => {
         try {
-          await this.context.registerTool({
-            name: operation.name,
+          const properties = {
             description: operation.description,
             inputSchema: schemaFor(operation),
-            annotations: { readOnlyHint: operation.method === "GET" },
-            execute: (input) => this.execute(operation, input, me, generation, controller.signal),
+            outputSchema,
+            annotations: {
+              readOnlyHint: operation.method === "GET",
+              consequentialHint: operation.method !== "GET",
+              untrustedContentHint: true,
+            },
+          };
+          await this.context.registerTool({
+            name: operation.name,
+            ...properties,
+            naturalLanguageProperties: properties,
+            execute: (input, options) => this.execute(operation, input, me, generation, controller.signal, options?.signal),
           }, { signal: controller.signal });
           this.registered.push(operation.name);
         } catch {
           if (!controller.signal.aborted) this.options.onRegistrationError?.();
         }
+      }));
+    }).catch(() => {
+      // A failed catalogue import must not poison this browser's registration queue.
+      this.operationsFlight = undefined;
+      if (generation === this.generation) {
+        this.key = "";
+        this.options.onRegistrationError?.();
       }
     });
     contextQueues.set(this.context, this.pending);
+    if (me) this.context.waitForToolsUntil?.(this.pending);
     return this.pending;
   }
 
@@ -165,21 +185,29 @@ export class WebMcpRegistry {
     return this.setIdentity(null);
   }
 
-  private async execute(operation: WebMcpOperation, input: unknown, registeredMe: MeResponse, generation: number, signal: AbortSignal) {
+  private async execute(operation: WebMcpOperation, input: unknown, registeredMe: MeResponse, generation: number, signal: AbortSignal, invocation?: AbortSignal) {
+    const assertActive = () => {
+      if (generation !== this.generation || signal.aborted) throw new ToolError(401, "This tool's Dashboard session is no longer active. Rediscover tools.");
+      if (invocation?.aborted) throw new ToolError(0, "Tool call cancelled.");
+    };
     let mutationStarted = false;
     try {
-      if (generation !== this.generation || signal.aborted) throw new ToolError(401, "This tool's Dashboard session is no longer active. Rediscover tools.");
+      assertActive();
       const request = buildOperationRequest(operation, input);
       // Never trust SWR's cached identity for execution. Each target API also rechecks live scope.
       const live = await this.getLiveIdentity();
+      // A delayed lookup must never restore tools after logout or an identity switch.
+      assertActive();
       if (identityKey(live) !== identityKey(registeredMe)) {
         this.options.onIdentity(live);
         void this.setIdentity(live);
         throw new ToolError(403, "The Dashboard identity or permissions changed. Rediscover tools before retrying.");
       }
-      if (generation !== this.generation || signal.aborted || !operationAllowed(operation, live)) throw new ToolError(403, "This operation is no longer available.");
+      if (!operationAllowed(operation, live)) throw new ToolError(403, "This operation is no longer available.");
       mutationStarted = operation.method !== "GET";
-      const data = operation.path === "/api/tob/me" ? live : await this.request(request.path, { ...request.init, signal });
+      const data = operation.path === "/api/tob/me" ? live : await this.request(request.path, {
+        ...request.init, signal: invocation ? AbortSignal.any([signal, invocation]) : signal,
+      });
       let uiRefreshFailed = false;
       if (mutationStarted) {
         // A refresh failure must not misreport a committed mutation as failed and cause duplicate replies/versions.

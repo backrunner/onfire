@@ -68,9 +68,11 @@ service-token policy. Follow the exact operator path list in the
 
 ## Dashboard WebMCP
 
-Log in to ToB in a compatible browser and keep a Dashboard page open. OnFire
-feature-detects `document.modelContext` and older `navigator.modelContext` APIs;
-unsupported browsers keep the ordinary UI. Discovery filters by current
+Log in to ToB in a compatible browser and keep the Dashboard tab open. Connect
+your agent to that tab once the page loads. OnFire registers tools through
+`window.toolManager` when available and supports earlier `document.modelContext`
+and `navigator.modelContext` browsers. Unsupported browsers keep the ordinary UI.
+Discovery filters by current
 permissions, and every invocation verifies live identity before calling normal
 scoped APIs. Preview exposes reads only.
 

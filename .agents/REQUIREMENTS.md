@@ -31,8 +31,10 @@
 ## Dashboard WebMCP
 
 - Register explicit, schema-described browser tools only inside authenticated
-  Dashboard pages, using native `document.modelContext` or the earlier
-  `navigator.modelContext` API when available.
+  Dashboard pages. Prefer native `window.toolManager` with
+  `naturalLanguageProperties` and support earlier `document.modelContext`
+  and `navigator.modelContext` registration APIs. Signal readiness during
+  asynchronous registration where supported.
 - Tool discovery follows the effective user's permissions; preview identities
   expose only reads. Each invocation verifies live identity and then uses the
   normal ToB API with server-side RBAC, target scope and business validation.
