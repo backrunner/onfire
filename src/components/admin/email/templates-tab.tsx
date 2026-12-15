@@ -65,6 +65,10 @@ let monacoTemplateEditorPromise: Promise<MonacoTemplateEditorModule> | null =
   null;
 
 function loadMonacoTemplateEditor(): Promise<MonacoTemplateEditorModule> {
+  // Keep Monaco and its web workers out of the server-side OpenNext bundle.
+  if (typeof window === "undefined") {
+    return Promise.reject(new Error("The template editor requires a browser."));
+  }
   if (!monacoTemplateEditorPromise) {
     monacoTemplateEditorPromise = import("./monaco-template-editor").catch(
       (error) => {

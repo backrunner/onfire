@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.29.0",
   "platform": "darwin-arm64",
   "scope": "All installed dependencies, including development and installed optional packages. Other platform binaries require separate review. Metadata is not a replacement for upstream license and NOTICE files.",
   "dependencies": [
     {
       "name": "@fontsource-variable/geist",
       "versions": [
-        "5.3.0"
+        "5.3.1"
       ],
       "license": "OFL-1.1",
       "author": "Google Inc.",
@@ -16,7 +16,7 @@
     {
       "name": "@fontsource-variable/geist-mono",
       "versions": [
-        "5.3.0"
+        "5.3.1"
       ],
       "license": "OFL-1.1",
       "author": "Google Inc.",
@@ -33,7 +33,7 @@
     {
       "name": "@img/sharp-darwin-arm64",
       "versions": [
-        "0.35.5"
+        "0.35.6"
       ],
       "license": "Apache-2.0",
       "author": "Lovell Fuller",
@@ -42,7 +42,7 @@
     {
       "name": "@img/sharp-libvips-darwin-arm64",
       "versions": [
-        "1.3.4"
+        "1.3.5"
       ],
       "license": "LGPL-3.0-or-later",
       "author": "Lovell Fuller",
@@ -69,7 +69,7 @@
     {
       "name": "@jridgewell/resolve-uri",
       "versions": [
-        "3.1.2"
+        "3.1.3"
       ],
       "license": "MIT",
       "author": "Justin Ridgewell",
@@ -96,7 +96,7 @@
     {
       "name": "@lucide/svelte",
       "versions": [
-        "1.61.0"
+        "1.91.0"
       ],
       "license": "ISC",
       "author": "Eric Fennis",
@@ -129,7 +129,7 @@
     {
       "name": "@oxc-project/types",
       "versions": [
-        "0.155.0"
+        "0.161.0"
       ],
       "license": "MIT",
       "author": "Boshen and oxc contributors",
@@ -163,7 +163,7 @@
     {
       "name": "@rolldown/binding-darwin-arm64",
       "versions": [
-        "1.2.15"
+        "1.4.0"
       ],
       "license": "MIT",
       "homepage": "https://rolldown.rs/"
@@ -171,7 +171,7 @@
     {
       "name": "@rolldown/pluginutils",
       "versions": [
-        "1.0.1"
+        "1.1.2"
       ],
       "license": "MIT",
       "homepage": "https://github.com/rolldown/plugins/tree/main/packages/pluginutils#readme"
@@ -179,7 +179,7 @@
     {
       "name": "@shikijs/core",
       "versions": [
-        "4.5.0"
+        "4.6.0"
       ],
       "license": "MIT",
       "author": "Pine Wu",
@@ -188,7 +188,7 @@
     {
       "name": "@shikijs/engine-javascript",
       "versions": [
-        "4.5.0"
+        "4.6.0"
       ],
       "license": "MIT",
       "author": "Anthony Fu",
@@ -197,7 +197,7 @@
     {
       "name": "@shikijs/engine-oniguruma",
       "versions": [
-        "4.5.0"
+        "4.6.0"
       ],
       "license": "MIT",
       "author": "Anthony Fu",
@@ -206,7 +206,7 @@
     {
       "name": "@shikijs/langs",
       "versions": [
-        "4.5.0"
+        "4.6.0"
       ],
       "license": "MIT",
       "author": "Anthony Fu",
@@ -215,7 +215,7 @@
     {
       "name": "@shikijs/primitive",
       "versions": [
-        "4.5.0"
+        "4.6.0"
       ],
       "license": "MIT",
       "author": "Anthony Fu",
@@ -224,7 +224,7 @@
     {
       "name": "@shikijs/themes",
       "versions": [
-        "4.5.0"
+        "4.6.0"
       ],
       "license": "MIT",
       "author": "Anthony Fu",
@@ -233,7 +233,7 @@
     {
       "name": "@shikijs/types",
       "versions": [
-        "4.5.0"
+        "4.6.0"
       ],
       "license": "MIT",
       "author": "Anthony Fu",
@@ -242,7 +242,7 @@
     {
       "name": "@shikijs/vscode-textmate",
       "versions": [
-        "10.0.2"
+        "10.1.0"
       ],
       "license": "MIT",
       "author": "Microsoft Corporation",
@@ -278,7 +278,7 @@
     {
       "name": "@sveltejs/adapter-static",
       "versions": [
-        "4.0.0"
+        "4.0.1"
       ],
       "license": "MIT",
       "homepage": "https://svelte.dev/docs/kit/adapter-static"
@@ -286,7 +286,7 @@
     {
       "name": "@sveltejs/kit",
       "versions": [
-        "3.1.0"
+        "3.5.3"
       ],
       "license": "MIT",
       "homepage": "https://svelte.dev"
@@ -294,7 +294,7 @@
     {
       "name": "@sveltejs/load-config",
       "versions": [
-        "0.2.3"
+        "0.2.4"
       ],
       "license": "MIT",
       "homepage": "https://github.com/sveltejs/language-tools#readme"
@@ -302,7 +302,7 @@
     {
       "name": "@sveltejs/vite-plugin-svelte",
       "versions": [
-        "7.3.1"
+        "7.3.3"
       ],
       "license": "MIT",
       "homepage": "https://github.com/sveltejs/vite-plugin-svelte#readme"
@@ -310,7 +310,7 @@
     {
       "name": "@tailwindcss/node",
       "versions": [
-        "4.3.3"
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://tailwindcss.com"
@@ -318,7 +318,7 @@
     {
       "name": "@tailwindcss/oxide",
       "versions": [
-        "4.3.3"
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://github.com/tailwindlabs/tailwindcss#readme"
@@ -326,7 +326,15 @@
     {
       "name": "@tailwindcss/oxide-darwin-arm64",
       "versions": [
-        "4.3.3"
+        "4.3.5"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/tailwindlabs/tailwindcss#readme"
+    },
+    {
+      "name": "@tailwindcss/oxide-wasm32-wasi",
+      "versions": [
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://github.com/tailwindlabs/tailwindcss#readme"
@@ -334,7 +342,7 @@
     {
       "name": "@tailwindcss/vite",
       "versions": [
-        "4.3.3"
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://tailwindcss.com"
@@ -350,7 +358,7 @@
     {
       "name": "@types/estree",
       "versions": [
-        "1.0.9"
+        "1.0.11"
       ],
       "license": "MIT",
       "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/estree"
@@ -390,7 +398,7 @@
     {
       "name": "@types/node",
       "versions": [
-        "26.6.5"
+        "26.6.12"
       ],
       "license": "MIT",
       "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node"
@@ -416,7 +424,7 @@
     {
       "name": "acorn",
       "versions": [
-        "8.19.0"
+        "8.19.2"
       ],
       "license": "MIT",
       "homepage": "https://github.com/acornjs/acorn"
@@ -558,7 +566,7 @@
     {
       "name": "commander",
       "versions": [
-        "15.0.0"
+        "15.1.0"
       ],
       "license": "MIT",
       "author": "TJ Holowaychuk",
@@ -567,7 +575,7 @@
     {
       "name": "cookie",
       "versions": [
-        "2.0.1"
+        "2.0.2"
       ],
       "license": "MIT",
       "author": "Roman Shtylman",
@@ -576,7 +584,7 @@
     {
       "name": "cross-spawn",
       "versions": [
-        "7.0.6"
+        "8.0.0"
       ],
       "license": "MIT",
       "author": "André Cruz",
@@ -644,14 +652,6 @@
       "homepage": "https://github.com/wooorm/decode-named-character-reference#readme"
     },
     {
-      "name": "deepmerge",
-      "versions": [
-        "4.3.1"
-      ],
-      "license": "MIT",
-      "homepage": "https://github.com/TehShrike/deepmerge"
-    },
-    {
       "name": "dequal",
       "versions": [
         "2.0.3"
@@ -672,7 +672,7 @@
     {
       "name": "devalue",
       "versions": [
-        "5.9.4"
+        "6.0.4"
       ],
       "license": "MIT",
       "homepage": "https://github.com/sveltejs/devalue#readme"
@@ -698,7 +698,7 @@
     {
       "name": "enhanced-resolve",
       "versions": [
-        "5.26.0"
+        "5.27.2"
       ],
       "license": "MIT",
       "author": "Tobias Koppers @sokra",
@@ -707,7 +707,7 @@
     {
       "name": "entities",
       "versions": [
-        "6.0.1"
+        "9.0.0"
       ],
       "license": "BSD-2-Clause",
       "author": "Felix Boehm",
@@ -751,7 +751,7 @@
     {
       "name": "esrap",
       "versions": [
-        "2.4.0"
+        "2.4.2"
       ],
       "license": "MIT",
       "homepage": "https://github.com/sveltejs/esrap#readme"
@@ -786,7 +786,7 @@
     {
       "name": "fastq",
       "versions": [
-        "1.20.3"
+        "1.20.4"
       ],
       "license": "ISC",
       "author": "Matteo Collina",
@@ -848,9 +848,9 @@
     {
       "name": "graceful-fs",
       "versions": [
-        "4.2.11"
+        "4.2.12"
       ],
-      "license": "ISC",
+      "license": "BlueOak-1.0.0",
       "homepage": "https://github.com/isaacs/node-graceful-fs#readme"
     },
     {
@@ -883,7 +883,7 @@
     {
       "name": "hast-util-from-html",
       "versions": [
-        "2.0.3"
+        "2.1.0"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -901,7 +901,7 @@
     {
       "name": "hast-util-from-parse5",
       "versions": [
-        "8.0.3"
+        "8.0.4"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -917,15 +917,6 @@
       "homepage": "https://github.com/syntax-tree/hast-util-heading-rank#readme"
     },
     {
-      "name": "hast-util-is-element",
-      "versions": [
-        "3.0.0"
-      ],
-      "license": "MIT",
-      "author": "Titus Wormer",
-      "homepage": "https://github.com/syntax-tree/hast-util-is-element#readme"
-    },
-    {
       "name": "hast-util-parse-selector",
       "versions": [
         "4.0.0"
@@ -937,7 +928,7 @@
     {
       "name": "hast-util-raw",
       "versions": [
-        "9.1.0"
+        "9.2.2"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -946,7 +937,7 @@
     {
       "name": "hast-util-to-html",
       "versions": [
-        "9.0.5"
+        "9.0.7"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -955,7 +946,7 @@
     {
       "name": "hast-util-to-parse5",
       "versions": [
-        "8.0.1"
+        "8.0.2"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -973,7 +964,7 @@
     {
       "name": "hast-util-to-text",
       "versions": [
-        "4.0.2"
+        "4.0.5"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -991,7 +982,7 @@
     {
       "name": "hastscript",
       "versions": [
-        "9.0.1"
+        "9.0.3"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -1070,15 +1061,6 @@
       "homepage": "https://github.com/Rich-Harris/is-reference#readme"
     },
     {
-      "name": "isexe",
-      "versions": [
-        "2.0.0"
-      ],
-      "license": "ISC",
-      "author": "Isaac Z. Schlueter",
-      "homepage": "https://github.com/isaacs/isexe#readme"
-    },
-    {
       "name": "jiti",
       "versions": [
         "2.7.0"
@@ -1089,7 +1071,7 @@
     {
       "name": "js-yaml",
       "versions": [
-        "3.15.2"
+        "3.15.3"
       ],
       "license": "MIT",
       "author": "Vladimir Zapparov",
@@ -1098,7 +1080,7 @@
     {
       "name": "katex",
       "versions": [
-        "0.19.0"
+        "0.19.1"
       ],
       "license": "MIT",
       "homepage": "https://katex.org"
@@ -1115,7 +1097,6 @@
     {
       "name": "lightningcss",
       "versions": [
-        "1.32.0",
         "1.33.0"
       ],
       "license": "MPL-2.0",
@@ -1124,7 +1105,6 @@
     {
       "name": "lightningcss-darwin-arm64",
       "versions": [
-        "1.32.0",
         "1.33.0"
       ],
       "license": "MPL-2.0",
@@ -1161,7 +1141,7 @@
       "name": "magic-string",
       "versions": [
         "0.30.21",
-        "1.4.3"
+        "1.4.5"
       ],
       "license": "MIT",
       "author": "Rich Harris",
@@ -1170,7 +1150,7 @@
     {
       "name": "markdown-table",
       "versions": [
-        "3.0.4"
+        "3.1.0"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -1179,7 +1159,7 @@
     {
       "name": "mdast-util-find-and-replace",
       "versions": [
-        "3.0.3"
+        "3.0.5"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -1206,7 +1186,7 @@
     {
       "name": "mdast-util-gfm-autolink-literal",
       "versions": [
-        "2.0.1"
+        "2.1.2"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -1233,7 +1213,7 @@
     {
       "name": "mdast-util-gfm-table",
       "versions": [
-        "2.0.0"
+        "2.0.1"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -1242,7 +1222,7 @@
     {
       "name": "mdast-util-gfm-task-list-item",
       "versions": [
-        "2.0.0"
+        "2.0.1"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -1269,7 +1249,7 @@
     {
       "name": "mdast-util-to-hast",
       "versions": [
-        "13.2.1"
+        "13.2.2"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -1278,7 +1258,7 @@
     {
       "name": "mdast-util-to-markdown",
       "versions": [
-        "2.2.0"
+        "2.2.6"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -1636,7 +1616,7 @@
     {
       "name": "obug",
       "versions": [
-        "2.2.1"
+        "3.0.0"
       ],
       "license": "MIT",
       "author": "Kevin Deng",
@@ -1680,7 +1660,7 @@
     {
       "name": "parse5",
       "versions": [
-        "7.3.0"
+        "8.1.1"
       ],
       "license": "MIT",
       "author": "Ivan Nikulin",
@@ -1689,7 +1669,7 @@
     {
       "name": "path-key",
       "versions": [
-        "3.1.1"
+        "4.0.0"
       ],
       "license": "MIT",
       "author": "Sindre Sorhus",
@@ -1717,7 +1697,7 @@
     {
       "name": "postcss",
       "versions": [
-        "8.5.31"
+        "8.5.35"
       ],
       "license": "MIT",
       "author": "Andrey Sitnik",
@@ -1897,7 +1877,7 @@
     {
       "name": "rolldown",
       "versions": [
-        "1.2.15"
+        "1.4.0"
       ],
       "license": "MIT",
       "homepage": "https://rolldown.rs/"
@@ -1923,7 +1903,7 @@
     {
       "name": "satori",
       "versions": [
-        "0.55.1"
+        "0.63.2"
       ],
       "license": "MPL-2.0",
       "author": "Shu Ding",
@@ -1941,7 +1921,7 @@
     {
       "name": "semver",
       "versions": [
-        "7.8.5"
+        "7.8.6"
       ],
       "license": "ISC",
       "author": "GitHub Inc.",
@@ -1950,7 +1930,7 @@
     {
       "name": "sharp",
       "versions": [
-        "0.35.5"
+        "0.35.6"
       ],
       "license": "Apache-2.0",
       "author": "Lovell Fuller",
@@ -1977,7 +1957,7 @@
     {
       "name": "shiki",
       "versions": [
-        "4.5.0"
+        "4.6.0"
       ],
       "license": "MIT",
       "author": "Pine Wu",
@@ -1995,7 +1975,7 @@
     {
       "name": "source-map-js",
       "versions": [
-        "1.2.2"
+        "1.3.0"
       ],
       "license": "BSD-3-Clause",
       "author": "Valentin 7rulnik Semirulnik",
@@ -2031,7 +2011,7 @@
     {
       "name": "stringify-entities",
       "versions": [
-        "4.0.4"
+        "4.0.5"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -2049,7 +2029,7 @@
     {
       "name": "svedocs",
       "versions": [
-        "0.3.0"
+        "0.5.0"
       ],
       "license": "MIT",
       "homepage": "https://github.com/backrunner/svedocs/tree/main/packages/svedocs#readme"
@@ -2057,7 +2037,7 @@
     {
       "name": "svedocs-cli",
       "versions": [
-        "0.3.0"
+        "0.5.0"
       ],
       "license": "MIT",
       "homepage": "https://github.com/backrunner/svedocs/tree/main/packages/cli#readme"
@@ -2065,7 +2045,7 @@
     {
       "name": "svelte",
       "versions": [
-        "5.57.2"
+        "5.61.0"
       ],
       "license": "MIT",
       "homepage": "https://svelte.dev"
@@ -2073,7 +2053,7 @@
     {
       "name": "svelte-check",
       "versions": [
-        "4.7.7"
+        "4.8.0"
       ],
       "license": "MIT",
       "author": "The Svelte Community",
@@ -2082,7 +2062,7 @@
     {
       "name": "tailwindcss",
       "versions": [
-        "4.3.3"
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://tailwindcss.com"
@@ -2090,7 +2070,7 @@
     {
       "name": "tapable",
       "versions": [
-        "2.3.3"
+        "2.3.6"
       ],
       "license": "MIT",
       "author": "Tobias Koppers @sokra",
@@ -2186,15 +2166,6 @@
       "homepage": "https://unifiedjs.com"
     },
     {
-      "name": "unist-util-find-after",
-      "versions": [
-        "5.0.0"
-      ],
-      "license": "MIT",
-      "author": "Titus Wormer",
-      "homepage": "https://github.com/syntax-tree/unist-util-find-after#readme"
-    },
-    {
       "name": "unist-util-is",
       "versions": [
         "4.1.0",
@@ -2236,7 +2207,7 @@
       "name": "unist-util-visit",
       "versions": [
         "2.0.3",
-        "5.1.0"
+        "5.2.0"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -2246,7 +2217,7 @@
       "name": "unist-util-visit-parents",
       "versions": [
         "3.1.1",
-        "6.0.2"
+        "6.1.0"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -2264,7 +2235,7 @@
     {
       "name": "vfile-location",
       "versions": [
-        "5.0.3"
+        "5.0.4"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -2274,7 +2245,7 @@
       "name": "vfile-message",
       "versions": [
         "2.0.4",
-        "4.0.3"
+        "4.0.4"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -2283,7 +2254,7 @@
     {
       "name": "vite",
       "versions": [
-        "8.3.5"
+        "8.4.3"
       ],
       "license": "MIT",
       "author": "Evan You",
@@ -2292,7 +2263,7 @@
     {
       "name": "vitefu",
       "versions": [
-        "1.1.3"
+        "1.1.4"
       ],
       "license": "MIT",
       "homepage": "https://github.com/svitejs/vitefu#readme"
@@ -2305,15 +2276,6 @@
       "license": "MIT",
       "author": "Titus Wormer",
       "homepage": "https://github.com/wooorm/web-namespaces#readme"
-    },
-    {
-      "name": "which",
-      "versions": [
-        "2.0.2"
-      ],
-      "license": "ISC",
-      "author": "Isaac Z. Schlueter",
-      "homepage": "https://github.com/isaacs/node-which#readme"
     },
     {
       "name": "zimmerframe",

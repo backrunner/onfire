@@ -7,7 +7,7 @@ order: 1
 ## Requirements
 
 Use Node.js `^22.17.0`, `^24.0.0`, or `>=26.0.0`, and the repository's pnpm
-version (currently `12.3.4`). Wrangler runs local D1; no production database is
+version (currently `12.29.0`). Wrangler runs local D1; no production database is
 needed for the demo. `apps/site` is a separate pnpm workspace.
 
 ## Install and initialize

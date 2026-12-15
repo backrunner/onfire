@@ -87,7 +87,7 @@ operator steps; a support subdomain can use Cloudflare MX while apex MX stays el
 
 ## Static documentation site
 
-`apps/site` is an independent workspace using svedocs 0.3.0 and SvelteKit 3.
+`apps/site` is an independent workspace using svedocs 0.5.0 and SvelteKit 3.
 Its canonical origin is `https://onfire.pwp.sh`. Pages settings are project root
 `apps/site`, build `pnpm install --frozen-lockfile && pnpm build`, output `build`,
 and `SITE_URL=https://onfire.pwp.sh`. English is `/` and `/docs/`; Chinese is

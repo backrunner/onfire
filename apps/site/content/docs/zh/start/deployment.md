@@ -77,7 +77,7 @@ Worker，再执行 `pnpm deploy:email-agent`。每个接收地址只路由到一
 
 ## 静态文档站
 
-`apps/site` 为独立工作空间，使用 svedocs 0.3.0 和 SvelteKit 3，准确 origin 为
+`apps/site` 为独立工作空间，使用 svedocs 0.5.0 和 SvelteKit 3，准确 origin 为
 `https://onfire.pwp.sh`。Pages 项目根为 `apps/site`，构建命令为
 `pnpm install --frozen-lockfile && pnpm build`，输出 `build`，变量
 `SITE_URL=https://onfire.pwp.sh`。英语位于 `/` 和 `/docs/`，中文位于 `/zh/`

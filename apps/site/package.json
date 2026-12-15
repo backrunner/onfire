@@ -12,25 +12,25 @@
     "licenses:inventory": "node scripts/dependency-licenses.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "5.3.0",
-    "@fontsource-variable/geist-mono": "5.3.0",
-    "@lucide/svelte": "1.61.0",
-    "@sveltejs/adapter-static": "^4.0.0",
-    "@sveltejs/kit": "^3.1.0",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "@tailwindcss/vite": "^4.3.3",
-    "svedocs": "0.3.0",
-    "svelte": "^5.57.2",
-    "tailwindcss": "^4.3.3",
-    "vite": "^8.3.5"
+    "@fontsource-variable/geist": "5.3.1",
+    "@fontsource-variable/geist-mono": "5.3.1",
+    "@lucide/svelte": "1.91.0",
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/kit": "^3.5.3",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "svedocs": "0.5.0",
+    "svelte": "^5.61.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "svedocs-cli": "0.3.0",
-    "svelte-check": "^4.7.7",
+    "@types/node": "^26.6.12",
+    "svedocs-cli": "0.5.0",
+    "svelte-check": "^4.8.0",
     "typescript": "^6.0.3"
   },
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.29.0",
   "license": "Apache-2.0",
   "imports": {
     "#lib/*": "./src/lib/*"

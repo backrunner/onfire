@@ -1,7 +1,7 @@
 # Engineering Reference
 
 - Runtime: Node.js 22.17+ (22/24/26+), Next.js 16 App Router, OpenNext Cloudflare, React 19, TypeScript strict.
-- The verified OpenNext 1.20.13 / Next 16.4.3 build uses Web API-only `src/middleware.ts`. Keep its routing tests in `src/middleware.test.ts` and verify adapter support before migrating to Node `proxy.ts`.
+- The verified OpenNext 1.21.0 / Next 16.5.1 build uses Web API-only `src/middleware.ts`. Keep its routing tests in `src/middleware.test.ts` and verify adapter support before migrating to Node `proxy.ts`.
 - OpenNext 1.20.13 includes Next 16.4's `preview-props.json` manifest fix upstream; the former pnpm patch is removed. Verify real Worker HTTP requests, since build and deployment dry-run do not detect missing runtime manifests.
 - Storage: D1/Drizzle, R2 documents, Vectorize 1024-dimension cosine index.
 - Authentication: Better Auth for ToB; minimal-claim JWT/API key and Product Identity Resolver v1 for ToC.

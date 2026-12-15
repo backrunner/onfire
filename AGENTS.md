@@ -1186,5 +1186,5 @@ for the separately recorded production deployment.
 
 - Use `xxx(comp): desc`, for example `feat(ai): add qwen embeddings` or `fix(rbac): scope assistant tickets`.
 - Do not commit, deploy, apply remote migrations, or create remote Cloudflare resources unless explicitly requested.
-- The verified OpenNext Cloudflare 1.20.13 / Next 16.4.3 build uses Web API-only `src/middleware.ts`. Verify adapter support before migrating to Node `proxy.ts`; domain routing is covered by `src/middleware.test.ts`.
+- The verified OpenNext Cloudflare 1.21.0 / Next 16.5.1 build uses Web API-only `src/middleware.ts`. Verify adapter support before migrating to Node `proxy.ts`; domain routing is covered by `src/middleware.test.ts`.
 - Track `pnpm-lock.yaml`, `wrangler.types.env`, and generated `worker-configuration.d.ts`; regenerate types after Wrangler config changes. pnpm 11 overrides belong in `pnpm-workspace.yaml`.

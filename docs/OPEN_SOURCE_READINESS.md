@@ -4,9 +4,22 @@ Review date: **2026-09-09**
 
 Revision reviewed: `f1523a3` plus the follow-up site cleanup commit.
 
+### Dependency security follow-up — 2026-12-16
+
+The application and static documentation site use pnpm 12.29.0. Full audits
+went from 26 findings in the application and nine in the site to zero in each.
+Production-only audits also passed. No advisories were suppressed. Three
+transitive packages in the Drizzle Kit and Wrangler toolchains are deprecated
+(`@esbuild-kit/core-utils`, `@esbuild-kit/esm-loader` and `node-domexception`).
+
+The regenerated darwin-arm64 inventories cover 810 application and 260 site
+entries, all with license metadata. See `.agents/STATUS.md` for the local
+Worker, browser, migration, and build checks. These results supersede earlier
+dependency snapshots and do not establish a production rollout.
+
 ### Dependency security follow-up — 2026-10-25
 
-The current worktree uses Next.js 16.4.3, React 19.3.1, Better Auth and plugins
+The October worktree used Next.js 16.4.3, React 19.3.1, Better Auth and plugins
 1.7.12, OpenNext 1.20.13, Wrangler 4.152.0 and Vitest 5.0.5. The independent
 site uses svedocs 0.3.0 and SvelteKit 3.1.0. TypeScript remains 6.0.3. No major
 version migration or release-age bypass is introduced. OpenNext now includes

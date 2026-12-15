@@ -1,13 +1,13 @@
 # OnFire site
 
 The public OnFire landing page and documentation site is a standalone SvelteKit
-app powered by svedocs 0.3.0 and SvelteKit 3. It is intentionally separate from
+app powered by svedocs 0.5.0 and SvelteKit 3. It is intentionally separate from
 the Next.js application so the marketing/docs surface can be deployed as a
 static Cloudflare site without changing the ticket system runtime.
 
 Use Node.js 22.17 or later and TypeScript 6.x. SvelteKit configuration now lives
 in `vite.config.ts`, and local imports use the package's `#lib/*` mapping. The
-framework and CLI are pinned together at 0.3.0. This release uses SvelteKit 3's
+framework and CLI are pinned together at 0.5.0. This release uses SvelteKit 3's
 `$app/env` directly; the former environment-import compatibility alias is removed.
 
 ```sh
@@ -69,18 +69,16 @@ notice ship in `/licenses/`. Vite emits bundled dependency notices at
 
 The site owns an independent pnpm workspace and lockfile. Upgrade from this
 folder with `pnpm exec svedocs upgrade <version> --package-manager pnpm`, then
-review overrides and the generated lockfile. svedocs 0.3.0 already includes
-Sharp 0.35.5, so the former Sharp override is removed. A global KaTeX 0.19.0
-override also covers older math-plugin dependencies, and the targeted
-`satori>fflate: 0.7.5` override fixes its pinned vulnerable 0.7.3 dependency.
+review overrides and the generated lockfile. The KaTeX 0.19.1 override
+covers older math plugins. Satori and its OpenType dependency both resolve
+fflate 0.7.5 through scoped overrides.
 
-The 2026-10-25 full and production dependency audits report no known
-vulnerabilities. This supersedes the 2026-10-14 build-dependency findings.
-Recheck both audits when upgrading upstream.
+The 2026-12-16 full and production dependency audits report no known
+vulnerabilities. Recheck both audits when upgrading upstream.
 
 Run `pnpm licenses:inventory` after dependency changes. It records the site's
 resolved dependencies in `dependency-licenses.json`, independently of the main
-application inventory. The current inventory covers 264 packages on darwin-arm64
+application inventory. The current inventory covers 260 packages on darwin-arm64
 and has no unknown license metadata; other platforms can resolve different native
 packages. This metadata check is not legal clearance.
 

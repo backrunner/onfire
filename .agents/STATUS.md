@@ -2,6 +2,32 @@
 
 Updated: 2026-12-16
 
+## Dependency maintenance — 2026-12-16
+
+- Updated Next.js to 16.5.1, OpenNext to 1.21.0, Better Auth and its plugins
+  to 1.7.30, Tiptap to 3.35.2, Monaco to 0.58.0 and Vitest to 5.1.2.
+  Pinned pnpm 12.29.0 in both workspaces and CI. Wrangler 4.172.1 preserves
+  Node 22.17 support. Wrangler 4.173 requires Node 22.19 or later.
+  Retained TypeScript 6.0.3 because SvelteKit 3.5.3 excludes TypeScript 7.0.
+- Updated svedocs and its CLI together to 0.5.0. Removed stale release-age
+  exclusions and redundant overrides. Scoped fixes cover Monaco's DOMPurify,
+  node-minify's Terser and the site's two fflate consumers. Both full and
+  production audits are clean in both workspaces. Regenerated Worker types
+  and both license inventories. The earlier Next.js build advisory is resolved.
+- Kept Monaco's browser-only import out of the server bundle. With the same
+  upgraded dependencies, Wrangler dry-run gzip size dropped from 5397.54 to
+  3982.42 KiB. This measures the local bundle, not live request latency.
+- Local Node 22.17.0 checks passed for frozen installs, generated bindings,
+  TypeScript, 945 tests, both Worker builds, Drizzle metadata, 37 migrations
+  on fresh local D1, deployment dry-runs and startup profiling. Local Worker
+  checks covered login/logout, Passkey listing, OAuth discovery, 118 WebMCP
+  tools with a ticket priority round trip, desktop/mobile rich-text editing,
+  HTML template editing, preview, formatting and minification. The customer
+  host and /support rendered the missing-credentials state and denied ToB APIs.
+- Site checks passed for Svelte, strict bilingual content, the static build,
+  Chromium and WebKit search and language switching, and machine-readable
+  outputs. No remote deployment, D1 mutation or live provider calls.
+
 ## Dashboard WebMCP compatibility — 2026-12-16
 
 - Prefer the draft `window.toolManager` registration API with agent-facing

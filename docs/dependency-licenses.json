@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.29.0",
   "platform": "darwin-arm64",
   "scope": "All installed dependencies, including development and installed optional packages. Other platform binaries require separate review. Metadata is not a replacement for upstream license and NOTICE files.",
   "dependencies": [
@@ -16,7 +16,7 @@
     {
       "name": "@assistant-ui/core",
       "versions": [
-        "0.3.31"
+        "0.3.41"
       ],
       "license": "MIT",
       "author": "AgentbaseAI Inc.",
@@ -25,7 +25,7 @@
     {
       "name": "@assistant-ui/react",
       "versions": [
-        "0.15.31"
+        "0.15.40"
       ],
       "license": "MIT",
       "author": "AgentbaseAI Inc.",
@@ -34,7 +34,7 @@
     {
       "name": "@assistant-ui/react-markdown",
       "versions": [
-        "0.14.24"
+        "0.14.27"
       ],
       "license": "MIT",
       "author": "AgentbaseAI Inc.",
@@ -43,7 +43,7 @@
     {
       "name": "@assistant-ui/store",
       "versions": [
-        "0.3.22"
+        "0.3.26"
       ],
       "license": "MIT",
       "author": "AgentbaseAI Inc.",
@@ -52,7 +52,7 @@
     {
       "name": "@assistant-ui/tap",
       "versions": [
-        "0.9.24"
+        "0.9.28"
       ],
       "license": "MIT",
       "author": "AgentbaseAI Inc.",
@@ -122,7 +122,7 @@
     {
       "name": "@aws-sdk/checksums",
       "versions": [
-        "3.1001.5"
+        "3.1002.9"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -176,7 +176,7 @@
     {
       "name": "@aws-sdk/core",
       "versions": [
-        "3.978.5"
+        "3.981.4"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -185,7 +185,7 @@
     {
       "name": "@aws-sdk/credential-provider-env",
       "versions": [
-        "3.972.76"
+        "3.972.88"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -194,7 +194,7 @@
     {
       "name": "@aws-sdk/credential-provider-http",
       "versions": [
-        "3.972.78"
+        "3.972.91"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -203,7 +203,7 @@
     {
       "name": "@aws-sdk/credential-provider-ini",
       "versions": [
-        "3.973.21"
+        "3.973.35"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -212,7 +212,7 @@
     {
       "name": "@aws-sdk/credential-provider-login",
       "versions": [
-        "3.972.83"
+        "3.972.96"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -221,7 +221,7 @@
     {
       "name": "@aws-sdk/credential-provider-node",
       "versions": [
-        "3.972.88"
+        "3.972.102"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -230,7 +230,7 @@
     {
       "name": "@aws-sdk/credential-provider-process",
       "versions": [
-        "3.972.76"
+        "3.972.88"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -239,7 +239,7 @@
     {
       "name": "@aws-sdk/credential-provider-sso",
       "versions": [
-        "3.973.20"
+        "3.973.32"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -248,7 +248,7 @@
     {
       "name": "@aws-sdk/credential-provider-web-identity",
       "versions": [
-        "3.972.82"
+        "3.972.94"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -257,7 +257,7 @@
     {
       "name": "@aws-sdk/dynamodb-codec",
       "versions": [
-        "3.973.50"
+        "3.973.64"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -275,7 +275,7 @@
     {
       "name": "@aws-sdk/middleware-bucket-endpoint",
       "versions": [
-        "3.972.54"
+        "3.972.68"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -284,7 +284,7 @@
     {
       "name": "@aws-sdk/middleware-endpoint-discovery",
       "versions": [
-        "3.972.34"
+        "3.972.41"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -293,7 +293,7 @@
     {
       "name": "@aws-sdk/middleware-expect-continue",
       "versions": [
-        "3.972.50"
+        "3.972.64"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -302,7 +302,7 @@
     {
       "name": "@aws-sdk/middleware-flexible-checksums",
       "versions": [
-        "3.974.60"
+        "3.974.72"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -311,7 +311,7 @@
     {
       "name": "@aws-sdk/middleware-host-header",
       "versions": [
-        "3.972.51"
+        "3.972.63"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -320,7 +320,7 @@
     {
       "name": "@aws-sdk/middleware-location-constraint",
       "versions": [
-        "3.972.47"
+        "3.972.61"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -329,7 +329,7 @@
     {
       "name": "@aws-sdk/middleware-logger",
       "versions": [
-        "3.972.50"
+        "3.972.62"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -338,7 +338,7 @@
     {
       "name": "@aws-sdk/middleware-recursion-detection",
       "versions": [
-        "3.972.52"
+        "3.972.64"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -347,7 +347,7 @@
     {
       "name": "@aws-sdk/middleware-sdk-s3",
       "versions": [
-        "3.972.81"
+        "3.972.95"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -356,7 +356,7 @@
     {
       "name": "@aws-sdk/middleware-sdk-sqs",
       "versions": [
-        "3.972.46"
+        "3.972.52"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -365,7 +365,7 @@
     {
       "name": "@aws-sdk/middleware-ssec",
       "versions": [
-        "3.972.47"
+        "3.972.61"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -374,7 +374,7 @@
     {
       "name": "@aws-sdk/middleware-user-agent",
       "versions": [
-        "3.972.80"
+        "3.972.92"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -383,7 +383,7 @@
     {
       "name": "@aws-sdk/nested-clients",
       "versions": [
-        "3.997.50"
+        "3.998.7"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -392,7 +392,7 @@
     {
       "name": "@aws-sdk/region-config-resolver",
       "versions": [
-        "3.972.54"
+        "3.972.66"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -402,7 +402,7 @@
       "name": "@aws-sdk/signature-v4-multi-region",
       "versions": [
         "3.984.0",
-        "3.996.49"
+        "3.996.53"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -411,7 +411,7 @@
     {
       "name": "@aws-sdk/token-providers",
       "versions": [
-        "3.1155.0"
+        "3.1188.0"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -420,7 +420,7 @@
     {
       "name": "@aws-sdk/types",
       "versions": [
-        "3.975.0"
+        "3.975.2"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -447,7 +447,7 @@
     {
       "name": "@aws-sdk/util-user-agent-browser",
       "versions": [
-        "3.972.51"
+        "3.972.63"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -456,7 +456,7 @@
     {
       "name": "@aws-sdk/util-user-agent-node",
       "versions": [
-        "3.973.66"
+        "3.973.78"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -465,7 +465,7 @@
     {
       "name": "@aws-sdk/xml-builder",
       "versions": [
-        "3.972.41"
+        "3.972.45"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -483,7 +483,7 @@
     {
       "name": "@babel/code-frame",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -492,7 +492,7 @@
     {
       "name": "@babel/compat-data",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -501,7 +501,7 @@
     {
       "name": "@babel/core",
       "versions": [
-        "7.29.7"
+        "7.29.19"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -510,7 +510,7 @@
     {
       "name": "@babel/generator",
       "versions": [
-        "7.29.8"
+        "7.29.19"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -519,7 +519,7 @@
     {
       "name": "@babel/helper-annotate-as-pure",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -528,7 +528,7 @@
     {
       "name": "@babel/helper-compilation-targets",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -537,7 +537,7 @@
     {
       "name": "@babel/helper-create-class-features-plugin",
       "versions": [
-        "7.29.7"
+        "7.29.18"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -546,7 +546,7 @@
     {
       "name": "@babel/helper-globals",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -555,7 +555,7 @@
     {
       "name": "@babel/helper-member-expression-to-functions",
       "versions": [
-        "7.29.7"
+        "7.29.18"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -564,7 +564,7 @@
     {
       "name": "@babel/helper-module-imports",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -573,7 +573,7 @@
     {
       "name": "@babel/helper-module-transforms",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -582,7 +582,7 @@
     {
       "name": "@babel/helper-optimise-call-expression",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -591,7 +591,7 @@
     {
       "name": "@babel/helper-plugin-utils",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -600,7 +600,7 @@
     {
       "name": "@babel/helper-replace-supers",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -609,7 +609,7 @@
     {
       "name": "@babel/helper-skip-transparent-expression-wrappers",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -618,7 +618,7 @@
     {
       "name": "@babel/helper-string-parser",
       "versions": [
-        "7.29.11"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -627,7 +627,7 @@
     {
       "name": "@babel/helper-validator-identifier",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -636,7 +636,7 @@
     {
       "name": "@babel/helper-validator-option",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -645,7 +645,7 @@
     {
       "name": "@babel/helpers",
       "versions": [
-        "7.29.10"
+        "7.29.19"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -654,7 +654,7 @@
     {
       "name": "@babel/parser",
       "versions": [
-        "7.29.11"
+        "7.29.19"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -663,7 +663,7 @@
     {
       "name": "@babel/plugin-syntax-jsx",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -672,7 +672,7 @@
     {
       "name": "@babel/plugin-syntax-typescript",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -681,7 +681,7 @@
     {
       "name": "@babel/plugin-transform-modules-commonjs",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -690,7 +690,7 @@
     {
       "name": "@babel/plugin-transform-typescript",
       "versions": [
-        "7.29.9"
+        "7.29.19"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -699,7 +699,7 @@
     {
       "name": "@babel/preset-typescript",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -708,7 +708,7 @@
     {
       "name": "@babel/runtime",
       "versions": [
-        "7.29.10"
+        "7.29.19"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -717,7 +717,7 @@
     {
       "name": "@babel/template",
       "versions": [
-        "7.29.7"
+        "7.29.17"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -726,7 +726,7 @@
     {
       "name": "@babel/traverse",
       "versions": [
-        "7.29.10"
+        "7.29.18"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -735,7 +735,7 @@
     {
       "name": "@babel/types",
       "versions": [
-        "7.29.11"
+        "7.29.18"
       ],
       "license": "MIT",
       "author": "The Babel Team",
@@ -744,7 +744,7 @@
     {
       "name": "@better-auth/core",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://www.better-auth.com"
@@ -752,7 +752,7 @@
     {
       "name": "@better-auth/drizzle-adapter",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://www.better-auth.com/docs/adapters/drizzle"
@@ -760,7 +760,7 @@
     {
       "name": "@better-auth/kysely-adapter",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://www.better-auth.com/docs/adapters/kysely"
@@ -768,7 +768,7 @@
     {
       "name": "@better-auth/memory-adapter",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://www.better-auth.com"
@@ -776,7 +776,7 @@
     {
       "name": "@better-auth/mongo-adapter",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://www.better-auth.com/docs/adapters/mongodb"
@@ -784,7 +784,7 @@
     {
       "name": "@better-auth/oauth-provider",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://www.better-auth.com/docs/plugins/oauth-provider"
@@ -792,7 +792,7 @@
     {
       "name": "@better-auth/passkey",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://www.better-auth.com/docs/plugins/passkey"
@@ -800,7 +800,7 @@
     {
       "name": "@better-auth/prisma-adapter",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://www.better-auth.com/docs/adapters/prisma"
@@ -808,7 +808,7 @@
     {
       "name": "@better-auth/telemetry",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://www.better-auth.com"
@@ -816,7 +816,7 @@
     {
       "name": "@better-auth/utils",
       "versions": [
-        "0.5.0"
+        "0.5.2"
       ],
       "license": "MIT",
       "author": "Bereket Engida",
@@ -825,7 +825,7 @@
     {
       "name": "@better-fetch/fetch",
       "versions": [
-        "1.3.2"
+        "1.3.3"
       ],
       "license": "MIT",
       "homepage": "https://github.com/better-auth/better-fetch#readme"
@@ -833,7 +833,7 @@
     {
       "name": "@cloudflare/kv-asset-handler",
       "versions": [
-        "0.5.0"
+        "0.5.1"
       ],
       "license": "MIT OR Apache-2.0",
       "author": "wrangler@cloudflare.com",
@@ -850,10 +850,28 @@
     {
       "name": "@cloudflare/workerd-darwin-arm64",
       "versions": [
-        "1.20261019.1"
+        "1.20261207.1"
       ],
       "license": "Apache-2.0",
       "homepage": "https://github.com/cloudflare/workerd#readme"
+    },
+    {
+      "name": "@cloudflare/workers-types",
+      "versions": [
+        "5.20261207.1"
+      ],
+      "license": "MIT OR Apache-2.0",
+      "author": "Cloudflare Workers DevProd Team",
+      "homepage": "https://github.com/cloudflare/workerd#readme"
+    },
+    {
+      "name": "@cloudflare/workers-utils",
+      "versions": [
+        "0.63.0"
+      ],
+      "license": "MIT OR Apache-2.0",
+      "author": "workers-devprod@cloudflare.com",
+      "homepage": "https://github.com/cloudflare/workers-sdk/tree/main/packages/workers-utils#readme"
     },
     {
       "name": "@cspotcode/source-map-support",
@@ -877,7 +895,8 @@
       "name": "@dotenvx/primitives",
       "versions": [
         "0.8.0",
-        "3.3.1"
+        "3.3.1",
+        "4.4.0"
       ],
       "license": "BSD-3-Clause",
       "author": "@motdotla",
@@ -886,7 +905,7 @@
     {
       "name": "@dotenvx/providers",
       "versions": [
-        "0.3.11"
+        "0.3.13"
       ],
       "license": "BSD-3-Clause"
     },
@@ -983,7 +1002,7 @@
     {
       "name": "@hono/node-server",
       "versions": [
-        "2.1.5"
+        "2.1.12"
       ],
       "license": "MIT",
       "author": "Yusuke Wada",
@@ -1000,7 +1019,8 @@
     {
       "name": "@img/sharp-darwin-arm64",
       "versions": [
-        "0.35.5"
+        "0.35.5",
+        "0.35.6"
       ],
       "license": "Apache-2.0",
       "author": "Lovell Fuller",
@@ -1009,7 +1029,8 @@
     {
       "name": "@img/sharp-libvips-darwin-arm64",
       "versions": [
-        "1.3.4"
+        "1.3.4",
+        "1.3.5"
       ],
       "license": "LGPL-3.0-or-later",
       "author": "Lovell Fuller",
@@ -1043,7 +1064,7 @@
     {
       "name": "@jridgewell/resolve-uri",
       "versions": [
-        "3.1.2"
+        "3.1.3"
       ],
       "license": "MIT",
       "author": "Justin Ridgewell",
@@ -1080,10 +1101,10 @@
     {
       "name": "@levischuck/tiny-cbor",
       "versions": [
-        "0.2.11"
+        "0.2.13"
       ],
       "license": "MIT",
-      "homepage": "https://github.com/levischuck/tiny-cbor#readme"
+      "homepage": "https://github.com/LeviSchuck/tiny-cbor#readme"
     },
     {
       "name": "@libsql/client",
@@ -1129,11 +1150,20 @@
     {
       "name": "@marsidev/react-turnstile",
       "versions": [
-        "1.6.3"
+        "1.7.0"
       ],
       "license": "MIT",
       "author": "Luis Marsiglia",
       "homepage": "https://github.com/marsidev/react-turnstile"
+    },
+    {
+      "name": "@modelcontextprotocol/core",
+      "versions": [
+        "2.5.0"
+      ],
+      "license": "Apache-2.0",
+      "author": "Anthropic, PBC",
+      "homepage": "https://modelcontextprotocol.io"
     },
     {
       "name": "@modelcontextprotocol/sdk",
@@ -1141,6 +1171,15 @@
         "1.32.2"
       ],
       "license": "MIT",
+      "author": "Anthropic, PBC",
+      "homepage": "https://modelcontextprotocol.io"
+    },
+    {
+      "name": "@modelcontextprotocol/server",
+      "versions": [
+        "2.5.0"
+      ],
+      "license": "Apache-2.0",
       "author": "Anthropic, PBC",
       "homepage": "https://modelcontextprotocol.io"
     },
@@ -1174,16 +1213,32 @@
     {
       "name": "@next/env",
       "versions": [
-        "16.4.3"
+        "16.5.1"
       ],
       "license": "MIT",
       "author": "Next.js Team",
       "homepage": "https://github.com/vercel/next.js#readme"
     },
     {
+      "name": "@next/safe-image-optimization",
+      "versions": [
+        "0.0.5"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/vercel-labs/next-safe-image-optimization#readme"
+    },
+    {
+      "name": "@next/safe-image-optimization-darwin-arm64",
+      "versions": [
+        "0.0.5"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/vercel-labs/next-safe-image-optimization#readme"
+    },
+    {
       "name": "@next/swc-darwin-arm64",
       "versions": [
-        "16.4.3"
+        "16.5.1"
       ],
       "license": "MIT",
       "homepage": "https://github.com/vercel/next.js#readme"
@@ -1191,7 +1246,7 @@
     {
       "name": "@noble/ciphers",
       "versions": [
-        "2.4.0"
+        "2.5.0"
       ],
       "license": "MIT",
       "author": "Paul Miller",
@@ -1200,7 +1255,7 @@
     {
       "name": "@noble/hashes",
       "versions": [
-        "2.4.0"
+        "2.5.0"
       ],
       "license": "MIT",
       "author": "Paul Miller",
@@ -1209,29 +1264,29 @@
     {
       "name": "@node-minify/core",
       "versions": [
-        "9.0.2"
+        "10.5.0"
       ],
       "license": "MIT",
       "author": "Rodolphe Stoclin",
-      "homepage": "https://github.com/srod/node-minify/tree/master/packages/core#readme"
+      "homepage": "https://github.com/srod/node-minify/tree/main/packages/core#readme"
     },
     {
       "name": "@node-minify/terser",
       "versions": [
-        "9.0.1"
+        "10.5.0"
       ],
       "license": "MIT",
       "author": "Rodolphe Stoclin",
-      "homepage": "https://github.com/srod/node-minify/tree/master/packages/terser#readme"
+      "homepage": "https://github.com/srod/node-minify/tree/main/packages/terser#readme"
     },
     {
       "name": "@node-minify/utils",
       "versions": [
-        "9.0.1"
+        "10.5.0"
       ],
       "license": "MIT",
       "author": "Rodolphe Stoclin",
-      "homepage": "https://github.com/srod/node-minify/tree/master/packages/utils#readme"
+      "homepage": "https://github.com/srod/node-minify/tree/main/packages/utils#readme"
     },
     {
       "name": "@nodelib/fs.scandir",
@@ -1260,7 +1315,7 @@
     {
       "name": "@opennextjs/aws",
       "versions": [
-        "4.1.12"
+        "4.3.0"
       ],
       "license": "MIT",
       "homepage": "https://opennext.js.org/aws"
@@ -1268,15 +1323,24 @@
     {
       "name": "@opennextjs/cloudflare",
       "versions": [
-        "1.20.13"
+        "1.21.0"
       ],
       "license": "MIT",
       "homepage": "https://github.com/opennextjs/opennextjs-cloudflare"
     },
     {
+      "name": "@opentelemetry/api",
+      "versions": [
+        "1.9.1"
+      ],
+      "license": "Apache-2.0",
+      "author": "OpenTelemetry Authors",
+      "homepage": "https://github.com/open-telemetry/opentelemetry-js/tree/main/api"
+    },
+    {
       "name": "@oxc-project/types",
       "versions": [
-        "0.155.0"
+        "0.161.0"
       ],
       "license": "MIT",
       "author": "Boshen and oxc contributors",
@@ -1285,7 +1349,7 @@
     {
       "name": "@peculiar/asn1-android",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1294,7 +1358,7 @@
     {
       "name": "@peculiar/asn1-cms",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1303,7 +1367,7 @@
     {
       "name": "@peculiar/asn1-csr",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1312,7 +1376,7 @@
     {
       "name": "@peculiar/asn1-ecc",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1321,7 +1385,7 @@
     {
       "name": "@peculiar/asn1-pfx",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1330,7 +1394,7 @@
     {
       "name": "@peculiar/asn1-pkcs8",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1339,7 +1403,7 @@
     {
       "name": "@peculiar/asn1-pkcs9",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1348,7 +1412,7 @@
     {
       "name": "@peculiar/asn1-rsa",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1357,7 +1421,7 @@
     {
       "name": "@peculiar/asn1-schema",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1366,7 +1430,7 @@
     {
       "name": "@peculiar/asn1-x509",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1375,7 +1439,7 @@
     {
       "name": "@peculiar/asn1-x509-attr",
       "versions": [
-        "2.11.0"
+        "2.11.1"
       ],
       "license": "MIT",
       "author": "PeculiarVentures, LLC",
@@ -1427,25 +1491,9 @@
       "homepage": "https://github.com/poppinss/exception#readme"
     },
     {
-      "name": "@radix-ui/number",
-      "versions": [
-        "1.1.3"
-      ],
-      "license": "MIT",
-      "homepage": "https://radix-ui.com/primitives"
-    },
-    {
-      "name": "@radix-ui/primitive",
-      "versions": [
-        "1.2.0"
-      ],
-      "license": "MIT",
-      "homepage": "https://radix-ui.com/primitives"
-    },
-    {
       "name": "@radix-ui/react-accessible-icon",
       "versions": [
-        "1.2.0"
+        "1.2.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1453,7 +1501,7 @@
     {
       "name": "@radix-ui/react-accordion",
       "versions": [
-        "1.3.1"
+        "1.3.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1461,7 +1509,7 @@
     {
       "name": "@radix-ui/react-alert-dialog",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1469,7 +1517,7 @@
     {
       "name": "@radix-ui/react-arrow",
       "versions": [
-        "1.1.17"
+        "1.1.20"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1477,7 +1525,7 @@
     {
       "name": "@radix-ui/react-aspect-ratio",
       "versions": [
-        "1.2.0"
+        "1.2.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1485,7 +1533,7 @@
     {
       "name": "@radix-ui/react-avatar",
       "versions": [
-        "1.3.1"
+        "1.3.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1493,7 +1541,7 @@
     {
       "name": "@radix-ui/react-checkbox",
       "versions": [
-        "1.4.1"
+        "1.4.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1501,7 +1549,7 @@
     {
       "name": "@radix-ui/react-collapsible",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1509,7 +1557,7 @@
     {
       "name": "@radix-ui/react-collection",
       "versions": [
-        "1.2.0"
+        "1.2.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1517,7 +1565,7 @@
     {
       "name": "@radix-ui/react-compose-refs",
       "versions": [
-        "1.1.5"
+        "1.1.7"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1525,7 +1573,7 @@
     {
       "name": "@radix-ui/react-context",
       "versions": [
-        "1.3.0"
+        "1.3.2"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1533,7 +1581,7 @@
     {
       "name": "@radix-ui/react-context-menu",
       "versions": [
-        "2.4.1"
+        "2.4.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1541,7 +1589,7 @@
     {
       "name": "@radix-ui/react-dialog",
       "versions": [
-        "1.3.1"
+        "1.3.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1549,7 +1597,7 @@
     {
       "name": "@radix-ui/react-direction",
       "versions": [
-        "1.2.0"
+        "1.2.2"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1557,7 +1605,7 @@
     {
       "name": "@radix-ui/react-dismissable-layer",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1565,7 +1613,7 @@
     {
       "name": "@radix-ui/react-dropdown-menu",
       "versions": [
-        "2.2.1"
+        "2.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1573,7 +1621,7 @@
     {
       "name": "@radix-ui/react-focus-guards",
       "versions": [
-        "1.2.0"
+        "1.2.2"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1581,7 +1629,7 @@
     {
       "name": "@radix-ui/react-focus-scope",
       "versions": [
-        "1.3.1"
+        "1.3.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1589,7 +1637,7 @@
     {
       "name": "@radix-ui/react-form",
       "versions": [
-        "0.3.0"
+        "0.3.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1597,7 +1645,7 @@
     {
       "name": "@radix-ui/react-hover-card",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1605,7 +1653,7 @@
     {
       "name": "@radix-ui/react-id",
       "versions": [
-        "1.1.4"
+        "1.1.6"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1613,7 +1661,7 @@
     {
       "name": "@radix-ui/react-label",
       "versions": [
-        "2.1.17"
+        "2.1.20"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1621,7 +1669,7 @@
     {
       "name": "@radix-ui/react-menu",
       "versions": [
-        "2.2.1"
+        "2.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1629,7 +1677,7 @@
     {
       "name": "@radix-ui/react-menubar",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1637,7 +1685,7 @@
     {
       "name": "@radix-ui/react-navigation-menu",
       "versions": [
-        "1.4.1"
+        "1.4.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1645,7 +1693,7 @@
     {
       "name": "@radix-ui/react-one-time-password-field",
       "versions": [
-        "0.2.1"
+        "0.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1653,7 +1701,7 @@
     {
       "name": "@radix-ui/react-password-toggle-field",
       "versions": [
-        "0.2.1"
+        "0.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1661,7 +1709,7 @@
     {
       "name": "@radix-ui/react-popover",
       "versions": [
-        "1.3.1"
+        "1.3.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1669,7 +1717,7 @@
     {
       "name": "@radix-ui/react-popper",
       "versions": [
-        "1.4.0"
+        "1.4.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1677,7 +1725,7 @@
     {
       "name": "@radix-ui/react-portal",
       "versions": [
-        "1.2.0"
+        "1.2.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1685,7 +1733,7 @@
     {
       "name": "@radix-ui/react-presence",
       "versions": [
-        "1.1.11"
+        "1.1.13"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1693,7 +1741,7 @@
     {
       "name": "@radix-ui/react-primitive",
       "versions": [
-        "2.2.0"
+        "2.2.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1701,7 +1749,7 @@
     {
       "name": "@radix-ui/react-progress",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1709,7 +1757,7 @@
     {
       "name": "@radix-ui/react-radio-group",
       "versions": [
-        "1.5.1"
+        "1.5.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1717,7 +1765,7 @@
     {
       "name": "@radix-ui/react-roving-focus",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1725,7 +1773,7 @@
     {
       "name": "@radix-ui/react-scroll-area",
       "versions": [
-        "1.4.0"
+        "1.4.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1733,7 +1781,7 @@
     {
       "name": "@radix-ui/react-select",
       "versions": [
-        "2.4.1"
+        "2.4.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1741,7 +1789,7 @@
     {
       "name": "@radix-ui/react-separator",
       "versions": [
-        "1.2.0"
+        "1.2.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1749,7 +1797,7 @@
     {
       "name": "@radix-ui/react-slider",
       "versions": [
-        "1.6.1"
+        "1.6.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1757,7 +1805,7 @@
     {
       "name": "@radix-ui/react-slot",
       "versions": [
-        "1.5.0"
+        "1.5.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1765,7 +1813,7 @@
     {
       "name": "@radix-ui/react-switch",
       "versions": [
-        "1.4.1"
+        "1.4.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1773,7 +1821,7 @@
     {
       "name": "@radix-ui/react-tabs",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1781,7 +1829,7 @@
     {
       "name": "@radix-ui/react-toast",
       "versions": [
-        "1.3.1"
+        "1.3.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1789,7 +1837,7 @@
     {
       "name": "@radix-ui/react-toggle",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1797,7 +1845,7 @@
     {
       "name": "@radix-ui/react-toggle-group",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1805,7 +1853,7 @@
     {
       "name": "@radix-ui/react-toolbar",
       "versions": [
-        "1.2.1"
+        "1.2.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1813,7 +1861,7 @@
     {
       "name": "@radix-ui/react-tooltip",
       "versions": [
-        "1.4.1"
+        "1.4.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1821,7 +1869,7 @@
     {
       "name": "@radix-ui/react-use-callback-ref",
       "versions": [
-        "1.1.5"
+        "1.1.7"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1829,7 +1877,7 @@
     {
       "name": "@radix-ui/react-use-controllable-state",
       "versions": [
-        "1.3.0"
+        "1.3.3"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1837,7 +1885,7 @@
     {
       "name": "@radix-ui/react-use-effect-event",
       "versions": [
-        "0.0.5"
+        "0.0.7"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1845,7 +1893,7 @@
     {
       "name": "@radix-ui/react-use-escape-keydown",
       "versions": [
-        "1.1.6"
+        "1.1.8"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1853,7 +1901,7 @@
     {
       "name": "@radix-ui/react-use-is-hydrated",
       "versions": [
-        "0.1.3"
+        "0.1.5"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1861,7 +1909,7 @@
     {
       "name": "@radix-ui/react-use-layout-effect",
       "versions": [
-        "1.1.4"
+        "1.1.6"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1869,15 +1917,7 @@
     {
       "name": "@radix-ui/react-use-previous",
       "versions": [
-        "1.1.4"
-      ],
-      "license": "MIT",
-      "homepage": "https://radix-ui.com/primitives"
-    },
-    {
-      "name": "@radix-ui/react-use-rect",
-      "versions": [
-        "1.1.4"
+        "1.1.6"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1885,7 +1925,7 @@
     {
       "name": "@radix-ui/react-use-size",
       "versions": [
-        "1.1.5"
+        "1.1.7"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1893,15 +1933,15 @@
     {
       "name": "@radix-ui/react-visually-hidden",
       "versions": [
-        "1.2.13"
+        "1.2.16"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
     },
     {
-      "name": "@radix-ui/rect",
+      "name": "@radix-ui/utils",
       "versions": [
-        "1.1.3"
+        "0.0.5"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -1909,7 +1949,7 @@
     {
       "name": "@rolldown/binding-darwin-arm64",
       "versions": [
-        "1.2.15"
+        "1.4.0"
       ],
       "license": "MIT",
       "homepage": "https://rolldown.rs/"
@@ -1917,7 +1957,7 @@
     {
       "name": "@rolldown/pluginutils",
       "versions": [
-        "1.0.1"
+        "1.1.2"
       ],
       "license": "MIT",
       "homepage": "https://github.com/rolldown/plugins/tree/main/packages/pluginutils#readme"
@@ -1934,7 +1974,7 @@
     {
       "name": "@shadcn/registry",
       "versions": [
-        "0.2.0"
+        "0.3.1"
       ],
       "license": "MIT",
       "author": "shadcn",
@@ -1988,7 +2028,7 @@
     {
       "name": "@smithy/core",
       "versions": [
-        "3.36.2"
+        "3.43.0"
       ],
       "license": "Apache-2.0",
       "author": "AWS Smithy Team",
@@ -1997,7 +2037,7 @@
     {
       "name": "@smithy/credential-provider-imds",
       "versions": [
-        "4.5.2"
+        "4.6.0"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -2033,7 +2073,7 @@
     {
       "name": "@smithy/fetch-http-handler",
       "versions": [
-        "5.8.0"
+        "5.8.1"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -2150,7 +2190,7 @@
     {
       "name": "@smithy/node-http-handler",
       "versions": [
-        "4.12.1"
+        "4.14.2"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -2168,7 +2208,7 @@
     {
       "name": "@smithy/signature-v4",
       "versions": [
-        "5.7.4"
+        "5.7.6"
       ],
       "license": "Apache-2.0",
       "author": "AWS SDK for JavaScript Team",
@@ -2186,7 +2226,7 @@
     {
       "name": "@smithy/types",
       "versions": [
-        "4.19.0"
+        "4.21.0"
       ],
       "license": "Apache-2.0",
       "author": "AWS Smithy Team",
@@ -2331,7 +2371,7 @@
     {
       "name": "@swc/helpers",
       "versions": [
-        "0.5.23"
+        "0.5.24"
       ],
       "license": "Apache-2.0",
       "author": "강동윤",
@@ -2340,7 +2380,7 @@
     {
       "name": "@tailwindcss/node",
       "versions": [
-        "4.3.3"
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://tailwindcss.com"
@@ -2348,7 +2388,7 @@
     {
       "name": "@tailwindcss/oxide",
       "versions": [
-        "4.3.3"
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://github.com/tailwindlabs/tailwindcss#readme"
@@ -2356,7 +2396,15 @@
     {
       "name": "@tailwindcss/oxide-darwin-arm64",
       "versions": [
-        "4.3.3"
+        "4.3.5"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/tailwindlabs/tailwindcss#readme"
+    },
+    {
+      "name": "@tailwindcss/oxide-wasm32-wasi",
+      "versions": [
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://github.com/tailwindlabs/tailwindcss#readme"
@@ -2364,7 +2412,7 @@
     {
       "name": "@tailwindcss/postcss",
       "versions": [
-        "4.3.3"
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://tailwindcss.com"
@@ -2372,7 +2420,7 @@
     {
       "name": "@tiptap/core",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2380,7 +2428,7 @@
     {
       "name": "@tiptap/extension-blockquote",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2388,7 +2436,7 @@
     {
       "name": "@tiptap/extension-bold",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2396,7 +2444,7 @@
     {
       "name": "@tiptap/extension-bubble-menu",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2404,7 +2452,7 @@
     {
       "name": "@tiptap/extension-bullet-list",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2412,7 +2460,7 @@
     {
       "name": "@tiptap/extension-code",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2420,7 +2468,7 @@
     {
       "name": "@tiptap/extension-code-block",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2428,7 +2476,7 @@
     {
       "name": "@tiptap/extension-document",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2436,7 +2484,7 @@
     {
       "name": "@tiptap/extension-dropcursor",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2444,7 +2492,7 @@
     {
       "name": "@tiptap/extension-floating-menu",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2452,7 +2500,7 @@
     {
       "name": "@tiptap/extension-gapcursor",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2460,7 +2508,7 @@
     {
       "name": "@tiptap/extension-hard-break",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2468,7 +2516,7 @@
     {
       "name": "@tiptap/extension-heading",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2476,7 +2524,7 @@
     {
       "name": "@tiptap/extension-horizontal-rule",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2484,7 +2532,7 @@
     {
       "name": "@tiptap/extension-image",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2492,7 +2540,7 @@
     {
       "name": "@tiptap/extension-italic",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2500,7 +2548,7 @@
     {
       "name": "@tiptap/extension-link",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2508,7 +2556,7 @@
     {
       "name": "@tiptap/extension-list",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2516,7 +2564,7 @@
     {
       "name": "@tiptap/extension-list-item",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2524,7 +2572,7 @@
     {
       "name": "@tiptap/extension-list-keymap",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2532,7 +2580,7 @@
     {
       "name": "@tiptap/extension-ordered-list",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2540,7 +2588,7 @@
     {
       "name": "@tiptap/extension-paragraph",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2548,7 +2596,7 @@
     {
       "name": "@tiptap/extension-strike",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2556,7 +2604,7 @@
     {
       "name": "@tiptap/extension-text",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2564,7 +2612,7 @@
     {
       "name": "@tiptap/extension-underline",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2572,7 +2620,7 @@
     {
       "name": "@tiptap/extensions",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2580,7 +2628,7 @@
     {
       "name": "@tiptap/pm",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2588,7 +2636,7 @@
     {
       "name": "@tiptap/react",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2596,7 +2644,7 @@
     {
       "name": "@tiptap/starter-kit",
       "versions": [
-        "3.32.0"
+        "3.35.2"
       ],
       "license": "MIT",
       "homepage": "https://tiptap.dev"
@@ -2604,7 +2652,7 @@
     {
       "name": "@ts-morph/common",
       "versions": [
-        "0.27.0"
+        "0.29.1"
       ],
       "license": "MIT",
       "author": "David Sherret",
@@ -2613,7 +2661,7 @@
     {
       "name": "@tsconfig/node18",
       "versions": [
-        "18.2.7"
+        "18.2.8"
       ],
       "license": "MIT",
       "homepage": "https://github.com/tsconfig/bases#readme"
@@ -2645,7 +2693,7 @@
     {
       "name": "@types/estree",
       "versions": [
-        "1.0.9"
+        "1.0.11"
       ],
       "license": "MIT",
       "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/estree"
@@ -2694,7 +2742,7 @@
       "name": "@types/node",
       "versions": [
         "18.19.130",
-        "26.6.5"
+        "26.6.12"
       ],
       "license": "MIT",
       "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node"
@@ -2718,7 +2766,7 @@
     {
       "name": "@types/react",
       "versions": [
-        "19.3.0"
+        "19.3.4"
       ],
       "license": "MIT",
       "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react"
@@ -2767,10 +2815,27 @@
     {
       "name": "@types/ws",
       "versions": [
-        "8.18.2"
+        "8.18.2",
+        "8.5.10"
       ],
       "license": "MIT",
       "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/ws"
+    },
+    {
+      "name": "@types/yargs",
+      "versions": [
+        "17.0.24"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/yargs"
+    },
+    {
+      "name": "@types/yargs-parser",
+      "versions": [
+        "21.0.3"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/yargs-parser"
     },
     {
       "name": "@ungap/structured-clone",
@@ -2784,7 +2849,7 @@
     {
       "name": "@vitest/mocker",
       "versions": [
-        "5.0.5"
+        "5.1.2"
       ],
       "license": "MIT",
       "homepage": "https://github.com/vitest-dev/vitest/tree/main/packages/mocker"
@@ -2792,10 +2857,19 @@
     {
       "name": "@vitest/spy",
       "versions": [
-        "5.0.5"
+        "5.1.2"
       ],
       "license": "MIT",
       "homepage": "https://vitest.dev/api/mock"
+    },
+    {
+      "name": "@vscode/diff",
+      "versions": [
+        "0.0.2-145"
+      ],
+      "license": "MIT",
+      "author": "Microsoft Corporation",
+      "homepage": "https://github.com/microsoft/vscode-packages/tree/main/vscode-diff"
     },
     {
       "name": "abort-controller",
@@ -2817,7 +2891,7 @@
     {
       "name": "acorn",
       "versions": [
-        "8.19.0"
+        "8.19.2"
       ],
       "license": "MIT",
       "homepage": "https://github.com/acornjs/acorn"
@@ -2863,7 +2937,7 @@
       "name": "ansi-regex",
       "versions": [
         "5.0.1",
-        "6.4.0"
+        "6.6.0"
       ],
       "license": "MIT",
       "author": "Sindre Sorhus",
@@ -2878,15 +2952,6 @@
       "license": "MIT",
       "author": "Sindre Sorhus",
       "homepage": "https://github.com/chalk/ansi-styles#readme"
-    },
-    {
-      "name": "aria-hidden",
-      "versions": [
-        "1.2.6"
-      ],
-      "license": "MIT",
-      "author": "Anton Korzunov",
-      "homepage": "https://github.com/theKashey/aria-hidden#readme"
     },
     {
       "name": "array-timsort",
@@ -2917,7 +2982,7 @@
     {
       "name": "assistant-cloud",
       "versions": [
-        "0.2.8"
+        "0.3.2"
       ],
       "license": "MIT",
       "author": "AgentbaseAI Inc.",
@@ -2926,7 +2991,7 @@
     {
       "name": "assistant-stream",
       "versions": [
-        "0.3.54"
+        "0.3.60"
       ],
       "license": "MIT",
       "author": "AgentbaseAI Inc.",
@@ -2988,7 +3053,7 @@
     {
       "name": "baseline-browser-mapping",
       "versions": [
-        "2.11.32"
+        "2.11.44"
       ],
       "license": "Apache-2.0",
       "homepage": "https://github.com/web-platform-dx/baseline-browser-mapping#readme"
@@ -2996,7 +3061,7 @@
     {
       "name": "better-auth",
       "versions": [
-        "1.7.12"
+        "1.7.30"
       ],
       "license": "MIT",
       "homepage": "https://better-auth.com"
@@ -3004,19 +3069,10 @@
     {
       "name": "better-call",
       "versions": [
-        "1.4.4"
+        "1.4.6"
       ],
       "license": "MIT",
       "homepage": "https://github.com/better-auth/better-call#readme"
-    },
-    {
-      "name": "blake3-wasm",
-      "versions": [
-        "2.1.5"
-      ],
-      "license": "MIT",
-      "author": "Connor Peet",
-      "homepage": "https://github.com/connor4312/blake3#readme"
     },
     {
       "name": "body-parser",
@@ -3029,7 +3085,7 @@
     {
       "name": "bowser",
       "versions": [
-        "2.14.1"
+        "2.15.1"
       ],
       "license": "MIT",
       "author": "Dustin Diaz",
@@ -3038,7 +3094,7 @@
     {
       "name": "brace-expansion",
       "versions": [
-        "5.0.12"
+        "5.1.4"
       ],
       "license": "MIT",
       "homepage": "https://github.com/juliangruber/brace-expansion#readme"
@@ -3055,7 +3111,7 @@
     {
       "name": "browserslist",
       "versions": [
-        "4.29.4"
+        "4.29.6"
       ],
       "license": "MIT",
       "author": "Andrey Sitnik",
@@ -3117,7 +3173,7 @@
     {
       "name": "caniuse-lite",
       "versions": [
-        "1.0.30001819"
+        "1.0.30001833"
       ],
       "license": "CC-BY-4.0",
       "author": "Ben Briggs",
@@ -3144,7 +3200,9 @@
     {
       "name": "chalk",
       "versions": [
-        "5.6.2"
+        "5.3.0",
+        "5.6.2",
+        "6.0.1"
       ],
       "license": "MIT",
       "homepage": "https://github.com/chalk/chalk#readme"
@@ -3188,7 +3246,7 @@
     {
       "name": "ci-info",
       "versions": [
-        "4.4.0"
+        "4.5.0"
       ],
       "license": "MIT",
       "author": "Thomas Watson Steen",
@@ -3251,7 +3309,7 @@
     {
       "name": "cloudflare",
       "versions": [
-        "4.5.0"
+        "5.2.0"
       ],
       "license": "Apache-2.0",
       "author": "Cloudflare",
@@ -3342,7 +3400,7 @@
     {
       "name": "concurrently",
       "versions": [
-        "10.0.6"
+        "10.1.0"
       ],
       "license": "MIT",
       "author": "Kimmo Brunfeldt",
@@ -3416,25 +3474,16 @@
     {
       "name": "cross-spawn",
       "versions": [
-        "7.0.6"
+        "7.1.2"
       ],
       "license": "MIT",
       "author": "André Cruz",
       "homepage": "https://github.com/moxystudio/node-cross-spawn"
     },
     {
-      "name": "cssesc",
-      "versions": [
-        "3.0.0"
-      ],
-      "license": "MIT",
-      "author": "Mathias Bynens",
-      "homepage": "https://mths.be/cssesc"
-    },
-    {
       "name": "csstype",
       "versions": [
-        "3.2.3"
+        "3.2.4"
       ],
       "license": "MIT",
       "author": "Fredrik Nicol",
@@ -3585,6 +3634,15 @@
       "homepage": "https://github.com/wooorm/devlop#readme"
     },
     {
+      "name": "devtools-protocol",
+      "versions": [
+        "0.0.1182435"
+      ],
+      "license": "BSD-3-Clause",
+      "author": "The Chromium Authors",
+      "homepage": "https://github.com/ChromeDevTools/devtools-protocol#readme"
+    },
+    {
       "name": "diff",
       "versions": [
         "8.0.4"
@@ -3603,7 +3661,7 @@
     {
       "name": "dompurify",
       "versions": [
-        "3.4.17"
+        "3.5.1"
       ],
       "license": "(MPL-2.0 OR Apache-2.0)",
       "author": "Dr.-Ing. Mario Heiderich, Cure53",
@@ -3621,6 +3679,7 @@
     {
       "name": "dotenv",
       "versions": [
+        "16.3.1",
         "17.4.2"
       ],
       "license": "BSD-2-Clause",
@@ -3674,7 +3733,7 @@
     {
       "name": "electron-to-chromium",
       "versions": [
-        "1.5.464"
+        "1.5.506"
       ],
       "license": "ISC",
       "author": "Kilian Valkhof",
@@ -3693,7 +3752,7 @@
     {
       "name": "encodeurl",
       "versions": [
-        "2.0.0"
+        "2.0.3"
       ],
       "license": "MIT",
       "homepage": "https://github.com/pillarjs/encodeurl#readme"
@@ -3701,7 +3760,7 @@
     {
       "name": "enhanced-resolve",
       "versions": [
-        "5.26.0"
+        "5.27.2"
       ],
       "license": "MIT",
       "author": "Tobias Koppers @sokra",
@@ -3896,7 +3955,7 @@
     {
       "name": "express-rate-limit",
       "versions": [
-        "8.7.1"
+        "8.7.6"
       ],
       "license": "MIT",
       "author": "Nathan Friedly",
@@ -3923,7 +3982,7 @@
     {
       "name": "fast-equals",
       "versions": [
-        "5.4.5"
+        "5.4.8"
       ],
       "license": "MIT",
       "author": "Tony Quetano",
@@ -3950,7 +4009,7 @@
     {
       "name": "fastq",
       "versions": [
-        "1.20.3"
+        "1.20.4"
       ],
       "license": "ISC",
       "author": "Matteo Collina",
@@ -4005,7 +4064,7 @@
     {
       "name": "form-data",
       "versions": [
-        "4.0.6"
+        "4.0.7"
       ],
       "license": "MIT",
       "author": "Felix Geisendörfer",
@@ -4157,7 +4216,7 @@
     {
       "name": "get-tsconfig",
       "versions": [
-        "4.14.3"
+        "4.14.7"
       ],
       "license": "MIT",
       "author": "Hiroki Osame",
@@ -4166,7 +4225,7 @@
     {
       "name": "glob",
       "versions": [
-        "14.0.2"
+        "14.0.9"
       ],
       "license": "BlueOak-1.0.0",
       "author": "Isaac Z. Schlueter",
@@ -4193,15 +4252,15 @@
     {
       "name": "graceful-fs",
       "versions": [
-        "4.2.11"
+        "4.2.12"
       ],
-      "license": "ISC",
+      "license": "BlueOak-1.0.0",
       "homepage": "https://github.com/isaacs/node-graceful-fs#readme"
     },
     {
       "name": "gzip-size",
       "versions": [
-        "6.0.0"
+        "7.0.0"
       ],
       "license": "MIT",
       "author": "Sindre Sorhus",
@@ -4237,7 +4296,7 @@
     {
       "name": "hast-util-to-jsx-runtime",
       "versions": [
-        "2.3.6"
+        "2.3.7"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -4255,7 +4314,7 @@
     {
       "name": "hono",
       "versions": [
-        "4.13.13"
+        "4.13.27"
       ],
       "license": "MIT",
       "author": "Yusuke Wada",
@@ -4336,7 +4395,7 @@
     {
       "name": "inline-style-parser",
       "versions": [
-        "0.2.7"
+        "0.2.9"
       ],
       "license": "MIT",
       "homepage": "https://github.com/remarkablemark/inline-style-parser#readme"
@@ -4344,7 +4403,7 @@
     {
       "name": "ip-address",
       "versions": [
-        "10.7.4"
+        "10.7.7"
       ],
       "license": "MIT",
       "author": "Beau Gunderson",
@@ -4564,7 +4623,7 @@
     {
       "name": "jose",
       "versions": [
-        "6.2.13"
+        "6.3.1"
       ],
       "license": "MIT",
       "author": "Filip Skokan",
@@ -4573,7 +4632,7 @@
     {
       "name": "js-base64",
       "versions": [
-        "3.9.4"
+        "3.9.10"
       ],
       "license": "BSD-3-Clause",
       "author": "Dan Kogai",
@@ -4647,7 +4706,7 @@
     {
       "name": "kysely",
       "versions": [
-        "0.29.7"
+        "0.29.9"
       ],
       "license": "MIT",
       "author": "Sami Koskimäki",
@@ -4665,7 +4724,6 @@
     {
       "name": "lightningcss",
       "versions": [
-        "1.32.0",
         "1.33.0"
       ],
       "license": "MPL-2.0",
@@ -4674,7 +4732,6 @@
     {
       "name": "lightningcss-darwin-arm64",
       "versions": [
-        "1.32.0",
         "1.33.0"
       ],
       "license": "MPL-2.0",
@@ -4720,7 +4777,7 @@
     {
       "name": "lru-cache",
       "versions": [
-        "11.5.3"
+        "11.6.0"
       ],
       "license": "BlueOak-1.0.0",
       "author": "Isaac Z. Schlueter",
@@ -4738,7 +4795,7 @@
     {
       "name": "lucide-react",
       "versions": [
-        "1.61.0"
+        "1.91.0"
       ],
       "license": "ISC",
       "author": "Eric Fennis",
@@ -4747,8 +4804,7 @@
     {
       "name": "magic-string",
       "versions": [
-        "0.30.21",
-        "1.4.3"
+        "1.4.5"
       ],
       "license": "MIT",
       "author": "Rich Harris",
@@ -4793,7 +4849,7 @@
     {
       "name": "mdast-util-mdx-jsx",
       "versions": [
-        "3.2.0"
+        "3.2.2"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -4820,7 +4876,7 @@
     {
       "name": "mdast-util-to-hast",
       "versions": [
-        "13.2.1"
+        "13.2.2"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -4829,7 +4885,7 @@
     {
       "name": "mdast-util-to-markdown",
       "versions": [
-        "2.2.0"
+        "2.2.6"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -5125,7 +5181,7 @@
     {
       "name": "miniflare",
       "versions": [
-        "5.20261019.2-beta"
+        "5.20261207.1"
       ],
       "license": "MIT",
       "author": "MrBBot",
@@ -5134,8 +5190,7 @@
     {
       "name": "minimatch",
       "versions": [
-        "10.2.6",
-        "11.0.1"
+        "11.0.13"
       ],
       "license": "BlueOak-1.0.0",
       "author": "Isaac Z. Schlueter",
@@ -5160,14 +5215,6 @@
       "homepage": "https://github.com/isaacs/minipass#readme"
     },
     {
-      "name": "mkdirp",
-      "versions": [
-        "3.0.1"
-      ],
-      "license": "MIT",
-      "homepage": "https://github.com/isaacs/node-mkdirp#readme"
-    },
-    {
       "name": "mnemonist",
       "versions": [
         "0.38.3"
@@ -5179,7 +5226,7 @@
     {
       "name": "monaco-editor",
       "versions": [
-        "0.57.0"
+        "0.58.0"
       ],
       "license": "MIT",
       "author": "Microsoft Corporation",
@@ -5223,7 +5270,7 @@
     {
       "name": "next",
       "versions": [
-        "16.4.3"
+        "16.5.1"
       ],
       "license": "MIT",
       "homepage": "https://nextjs.org"
@@ -5249,7 +5296,7 @@
     {
       "name": "node-releases",
       "versions": [
-        "2.0.60"
+        "2.0.69"
       ],
       "license": "MIT",
       "author": "Sergey Rubanov",
@@ -5277,7 +5324,7 @@
     {
       "name": "object-inspect",
       "versions": [
-        "1.13.4"
+        "1.14.0"
       ],
       "license": "MIT",
       "author": "James Halliday",
@@ -5451,7 +5498,7 @@
     {
       "name": "path-scurry",
       "versions": [
-        "3.0.0"
+        "3.0.3"
       ],
       "license": "BlueOak-1.0.0",
       "author": "Isaac Z. Schlueter",
@@ -5496,7 +5543,7 @@
     {
       "name": "pkce-challenge",
       "versions": [
-        "5.0.1"
+        "5.0.2"
       ],
       "license": "MIT",
       "author": "crouchcd",
@@ -5522,7 +5569,7 @@
     {
       "name": "postal-mime",
       "versions": [
-        "4.1.4"
+        "4.2.1"
       ],
       "license": "MIT-0",
       "author": "Andris Reinman",
@@ -5531,7 +5578,7 @@
     {
       "name": "postcss",
       "versions": [
-        "8.5.31"
+        "8.5.35"
       ],
       "license": "MIT",
       "author": "Andrey Sitnik",
@@ -5540,7 +5587,7 @@
     {
       "name": "postcss-selector-parser",
       "versions": [
-        "7.1.7"
+        "7.2.1"
       ],
       "license": "MIT",
       "homepage": "https://github.com/postcss/postcss-selector-parser"
@@ -5593,7 +5640,7 @@
     {
       "name": "prosemirror-changeset",
       "versions": [
-        "2.4.4"
+        "2.4.7"
       ],
       "license": "MIT"
     },
@@ -5622,17 +5669,16 @@
     {
       "name": "prosemirror-history",
       "versions": [
-        "1.5.1"
+        "1.5.3"
       ],
       "license": "MIT"
     },
     {
       "name": "prosemirror-inputrules",
       "versions": [
-        "1.5.1"
+        "1.7.0"
       ],
-      "license": "MIT",
-      "homepage": "https://github.com/prosemirror/prosemirror-inputrules#readme"
+      "license": "MIT"
     },
     {
       "name": "prosemirror-keymap",
@@ -5645,17 +5691,16 @@
     {
       "name": "prosemirror-model",
       "versions": [
-        "1.25.12"
+        "1.25.13"
       ],
       "license": "MIT"
     },
     {
       "name": "prosemirror-schema-list",
       "versions": [
-        "1.5.1"
+        "1.6.1"
       ],
-      "license": "MIT",
-      "homepage": "https://github.com/prosemirror/prosemirror-schema-list#readme"
+      "license": "MIT"
     },
     {
       "name": "prosemirror-state",
@@ -5676,14 +5721,14 @@
     {
       "name": "prosemirror-transform",
       "versions": [
-        "1.12.4"
+        "1.13.0"
       ],
       "license": "MIT"
     },
     {
       "name": "prosemirror-view",
       "versions": [
-        "1.42.8"
+        "1.44.4"
       ],
       "license": "MIT"
     },
@@ -5726,7 +5771,7 @@
     {
       "name": "qs",
       "versions": [
-        "6.16.1"
+        "6.17.2"
       ],
       "license": "BSD-3-Clause",
       "homepage": "https://github.com/ljharb/qs"
@@ -5743,7 +5788,7 @@
     {
       "name": "radix-ui",
       "versions": [
-        "1.8.1"
+        "1.8.4"
       ],
       "license": "MIT",
       "homepage": "https://radix-ui.com/primitives"
@@ -5803,7 +5848,7 @@
     {
       "name": "react-remove-scroll-bar",
       "versions": [
-        "2.3.8"
+        "2.3.9"
       ],
       "license": "MIT",
       "author": "Anton Korzunov",
@@ -5900,6 +5945,15 @@
       "homepage": "https://github.com/privatenumber/resolve-pkg-maps#readme"
     },
     {
+      "name": "resolve.exports",
+      "versions": [
+        "2.0.4"
+      ],
+      "license": "MIT",
+      "author": "Luke Edwards",
+      "homepage": "https://github.com/lukeed/resolve.exports#readme"
+    },
+    {
       "name": "restore-cursor",
       "versions": [
         "5.1.0"
@@ -5920,7 +5974,7 @@
     {
       "name": "rolldown",
       "versions": [
-        "1.2.15"
+        "1.4.0"
       ],
       "license": "MIT",
       "homepage": "https://rolldown.rs/"
@@ -5945,7 +5999,7 @@
     {
       "name": "router",
       "versions": [
-        "2.2.0"
+        "2.3.0"
       ],
       "license": "MIT",
       "author": "Douglas Christopher Wilson",
@@ -6016,8 +6070,8 @@
     {
       "name": "semver",
       "versions": [
-        "6.3.1",
-        "7.8.5"
+        "6.3.2",
+        "7.8.6"
       ],
       "license": "ISC",
       "author": "GitHub Inc.",
@@ -6053,7 +6107,7 @@
     {
       "name": "set-cookie-parser",
       "versions": [
-        "3.2.1"
+        "3.2.3"
       ],
       "license": "MIT",
       "author": "Nathan Friedly",
@@ -6071,7 +6125,7 @@
     {
       "name": "shadcn",
       "versions": [
-        "4.22.1"
+        "4.24.1"
       ],
       "license": "MIT",
       "author": "shadcn",
@@ -6080,7 +6134,8 @@
     {
       "name": "sharp",
       "versions": [
-        "0.35.5"
+        "0.35.5",
+        "0.35.6"
       ],
       "license": "Apache-2.0",
       "author": "Lovell Fuller",
@@ -6180,7 +6235,7 @@
     {
       "name": "socks",
       "versions": [
-        "2.8.10"
+        "2.8.11"
       ],
       "license": "MIT",
       "author": "Josh Glazebrook",
@@ -6207,7 +6262,7 @@
     {
       "name": "source-map-js",
       "versions": [
-        "1.2.2"
+        "1.3.0"
       ],
       "license": "BSD-3-Clause",
       "author": "Valentin 7rulnik Semirulnik",
@@ -6278,7 +6333,7 @@
     {
       "name": "stringify-entities",
       "versions": [
-        "4.0.4"
+        "4.0.5"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -6323,18 +6378,9 @@
       "homepage": "https://github.com/sindresorhus/strip-final-newline#readme"
     },
     {
-      "name": "style-to-js",
-      "versions": [
-        "1.1.21"
-      ],
-      "license": "MIT",
-      "author": "Mark",
-      "homepage": "https://github.com/remarkablemark/style-to-js#readme"
-    },
-    {
       "name": "style-to-object",
       "versions": [
-        "1.0.14"
+        "2.0.2"
       ],
       "license": "MIT",
       "author": "Mark",
@@ -6351,7 +6397,8 @@
     {
       "name": "supports-color",
       "versions": [
-        "10.2.2"
+        "10.2.2",
+        "11.0.0"
       ],
       "license": "MIT",
       "author": "Sindre Sorhus",
@@ -6368,7 +6415,7 @@
     {
       "name": "systeminformation",
       "versions": [
-        "5.33.16"
+        "5.33.34"
       ],
       "license": "MIT",
       "author": "Sebastian Hildebrandt",
@@ -6377,7 +6424,7 @@
     {
       "name": "tailwind-merge",
       "versions": [
-        "3.7.0"
+        "3.7.3"
       ],
       "license": "MIT",
       "author": "Dany Castillo",
@@ -6386,7 +6433,7 @@
     {
       "name": "tailwindcss",
       "versions": [
-        "4.3.3"
+        "4.3.5"
       ],
       "license": "MIT",
       "homepage": "https://tailwindcss.com"
@@ -6394,7 +6441,7 @@
     {
       "name": "tapable",
       "versions": [
-        "2.3.3"
+        "2.3.6"
       ],
       "license": "MIT",
       "author": "Tobias Koppers @sokra",
@@ -6403,7 +6450,7 @@
     {
       "name": "terser",
       "versions": [
-        "5.36.0"
+        "5.51.4"
       ],
       "license": "BSD-2-Clause",
       "author": "Mihai Bazon",
@@ -6421,7 +6468,7 @@
     {
       "name": "tinybench",
       "versions": [
-        "6.2.2"
+        "6.2.5"
       ],
       "license": "MIT",
       "homepage": "https://github.com/tinylibs/tinybench#readme"
@@ -6429,7 +6476,7 @@
     {
       "name": "tinyexec",
       "versions": [
-        "1.3.1"
+        "1.5.1"
       ],
       "license": "MIT",
       "author": "James Garbutt",
@@ -6501,7 +6548,7 @@
     {
       "name": "ts-morph",
       "versions": [
-        "26.0.0"
+        "28.0.0"
       ],
       "license": "MIT",
       "author": "David Sherret",
@@ -6529,7 +6576,7 @@
       "name": "tslib",
       "versions": [
         "1.14.1",
-        "2.8.1"
+        "2.9.1"
       ],
       "license": "0BSD",
       "author": "Microsoft Corp.",
@@ -6538,7 +6585,7 @@
     {
       "name": "tsx",
       "versions": [
-        "4.23.15"
+        "4.23.16"
       ],
       "license": "MIT",
       "author": "Hiroki Osame",
@@ -6591,8 +6638,9 @@
     {
       "name": "undici",
       "versions": [
-        "6.29.1",
-        "7.30.1"
+        "6.29.2",
+        "7.30.2",
+        "7.30.5"
       ],
       "license": "MIT",
       "homepage": "https://undici.nodejs.org"
@@ -6662,7 +6710,7 @@
     {
       "name": "unist-util-visit",
       "versions": [
-        "5.1.0"
+        "5.2.0"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -6671,7 +6719,7 @@
     {
       "name": "unist-util-visit-parents",
       "versions": [
-        "6.0.2"
+        "6.1.0"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -6698,7 +6746,7 @@
     {
       "name": "update-browserslist-db",
       "versions": [
-        "1.3.4"
+        "1.4.0"
       ],
       "license": "MIT",
       "author": "Andrey Sitnik",
@@ -6800,7 +6848,7 @@
     {
       "name": "vfile-message",
       "versions": [
-        "4.0.3"
+        "4.0.4"
       ],
       "license": "MIT",
       "author": "Titus Wormer",
@@ -6809,7 +6857,7 @@
     {
       "name": "vite",
       "versions": [
-        "8.3.5"
+        "8.4.3"
       ],
       "license": "MIT",
       "author": "Evan You",
@@ -6818,7 +6866,7 @@
     {
       "name": "vitest",
       "versions": [
-        "5.0.5"
+        "5.1.2"
       ],
       "license": "MIT",
       "author": "Anthony Fu",
@@ -6891,7 +6939,7 @@
     {
       "name": "workerd",
       "versions": [
-        "1.20261019.1"
+        "1.20261207.1"
       ],
       "license": "Apache-2.0",
       "homepage": "https://github.com/cloudflare/workerd#readme"
@@ -6899,7 +6947,7 @@
     {
       "name": "wrangler",
       "versions": [
-        "4.152.0"
+        "4.172.1"
       ],
       "license": "MIT OR Apache-2.0",
       "author": "wrangler@cloudflare.com",
@@ -6936,8 +6984,8 @@
     {
       "name": "ws",
       "versions": [
-        "8.21.0",
-        "8.22.0"
+        "8.23.1",
+        "8.23.2"
       ],
       "license": "MIT",
       "author": "Einar Otto Stangvik",
@@ -6984,8 +7032,8 @@
       "name": "yargs",
       "versions": [
         "15.4.1",
-        "18.0.0",
-        "18.2.0"
+        "18.2.0",
+        "18.2.1"
       ],
       "license": "MIT",
       "homepage": "https://yargs.js.org/"
@@ -7039,6 +7087,7 @@
     {
       "name": "zod",
       "versions": [
+        "4.6.6",
         "4.6.7"
       ],
       "license": "MIT",
@@ -7057,7 +7106,7 @@
     {
       "name": "zustand",
       "versions": [
-        "5.0.16"
+        "5.1.0"
       ],
       "license": "MIT",
       "author": "Paul Henschel",

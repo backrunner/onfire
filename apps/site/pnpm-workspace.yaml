@@ -1,15 +1,10 @@
 packages:
   - .
 allowBuilds:
-  esbuild: true
   sharp: true
-  workerd: true
 
-minimumReleaseAgeExclude:
-  - satori@0.55.1
-  - svedocs-cli@0.3.0
-  - svedocs@0.3.0
-# rehype/remark math still resolve older KaTeX; keep the full tree patched.
+# Keep the math plugins on the patched KaTeX release.
 overrides:
+  katex: 0.19.1
   'satori>fflate': 0.7.5
-  katex: 0.19.0
+  '@shuding/opentype.js>fflate': 0.7.5
